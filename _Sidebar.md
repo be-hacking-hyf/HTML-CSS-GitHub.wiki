@@ -1,6 +1,6 @@
 * [HTML, CSS, GitHub](./)  
-  * [Module Prep](Module-Prep)  
-  * [Module Resources](Module-Resources)  
+  * [Prep Work](Module-Prep)  
+  * [Resources](Module-Resources)  
 * [Week 1](Week-1)
   * [Prep Work](Week-1-Prep)
   * [Lesson Plan](Week-1-Lesson-Plan)
