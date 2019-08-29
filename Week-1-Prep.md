@@ -42,7 +42,6 @@
 ### Join:
 
 - GitHub: https://www.github.com
-- Slack: https://hackyourfuture-cph.slack.com/signup
 
 (if you have problems with signing up for Slack, let me know and I can add you directly) Once you are in, join the channel #class{your class number} and write "hej 👋".
 So if your classnumber is 8 the slack channel will be called #class08
@@ -74,5 +73,3 @@ Any of the ones listed below is fine.
 
 If you have no experience or preference when it comes to working with text editor just install Visual studio, you can always switch to another editor later on in the program.
 
-### Curriculum
-Don't forget to take a look at the [HackYourFuture curriculum](https://github.com/HackYourFuture/curriculum). Go through it and make sure you have an idea of what you will learn at HackYourFuture :muscle:
