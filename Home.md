@@ -8,16 +8,26 @@ We will focus on _responsive_ web development : you will learn how to make your 
 
 So since this is your first module, what can you expect the next three weeks?
 
-## Planning for Current Class
-| Week | Topic | Preparation | Homework | Review |
-| ---- | ----- | ---- |----------|--------|
-| 1. | DOM, HTML/CSS syntax | [Preparation](/Week1/preparation.md) | [Homework](/Week1/homework.md) |-|
-| 2. | Responsive design, media queries, developer tools | [Preparation](/Week2/preparation.md) | [Homework](/Week2/homework.md) |-|
-| 3. | Recap, useful resources on the web| [Preparation](/Week2/preparation.md) | [Homework](/Week3/homework.md) |-|
+## What to Expect
 
-Please get yourself familiar with this repository by navigating your way through the different README files. Kind note: make sure to read assignment requirements properly for handing them in, in the end this saves both you and your teacher a lot of time. If you have any questions or something is not entirely clear ¯\\\_(ツ)_/¯, please ask/comment on Slack!
+| Week | Learning Objectives | Lesson Plan | Project
+| ---- | ----- | ---- |----------|
+| 1. | - Cloning, Pushing & pulling <br> - Pull Requests <br> - Incremental Development <br> - How to complete the homework | - Welcome! <br> - Software Check <br> - GitHub Practice <br> - Project Launch | Human-Intelligence TicTacToe Board |
+| 2. | - Using the Developer Tools <br> - Inspecting and Replicating websites <br> - Correctly applying CSS | - Week 1 project review <br> - GitHub Practice <br> - DevTools Practice <br> - Homework Launch | Replicate the DuckDuckGo home page |
+| 3. | - Master the first two week's objectives | - Week 2 project review <br> - GitHub Practice <br> - DevTool Practice <br> - Homework Launch   | (something with HTML5 forms) |
+
+Please get yourself familiar with this module by navigating your way through the files in this wiki and the homework [in the repository](https://github.com/be-hacking-hyf/html-css-github). Kind note: make sure to read assignment requirements properly for handing them in, in the end this saves both you and your teacher a lot of time. If you have any questions or something is not entirely clear ¯\\\_(ツ)_/¯, please ask/comment on Slack!
 
 ## Learning goals for this module:
+
+__GitHub & Development Workflow__
+* Cloning, pushing & pulling with a git client
+* Forking & Pull Requests
+* GitHub Issues
+* Inspecting with the browser Developer Tools
+* Planned and incremental development
+
+__HTML & CSS__
 * Basic understanding of HTML and CSS  
 * Basic understanding of Accessible Rich Internet Applications (ARIA)  
 * Know how to organize your files  
