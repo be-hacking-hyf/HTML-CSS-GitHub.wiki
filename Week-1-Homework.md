@@ -19,9 +19,9 @@ Read about [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5
 1. Send a pull request with your markdown bio to the class-6 repository. [instructions are right here](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios)
 2. Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
 3. Complete these steps of [LearnGitBranching](https://learngitbranching.js.org/)
-  * Main/Intro steps 1, 2 & 3
-  * Remote/Push & Pull steps 1, 2, 3 & 4
-  * This assignment is on the honor system. You're only hurting yourself if you don't complete it!
+    * Main/Intro steps 1, 2 & 3
+    * Remote/Push & Pull steps 1, 2, 3 & 4
+    * This assignment is on the honor system. You're only hurting yourself if you don't complete it!
 
 ## Hand in Homework:
 - You can find the instructions for handing the project [right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
