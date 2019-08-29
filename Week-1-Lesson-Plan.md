@@ -1,106 +1,61 @@
+## Week 1 Sunday Class
+
+Welcome to your first day of Hack Your Future!
+
+The main goal of this first Sunday is to make sure you have everything in place to get busy with the homework on Monday morning (or even Sunday night!).  You can expect that we will do very little coding and a lot of clicking.  
+
+We'll make sure you have all the correct software installed, that you know how to download and upload your homework to GitHub, that you know how to edit and open HTML & CSS on your computer, that you know how to submit your work, and that you understand what a good finished project will look like.
+
+The rest is up to you!  We'll answer your questions on HTML & CSS over slack and will review the Week 1 project at the beginning of Week 1 Sunday, but this course is mostly self-study and we've recommended some top-knotch tutorials in the "Helpful Links" section of this wiki.  So have it!
+
+
+
+### Agenda:
+- [Welcome!](#welcome-to-hack-your-future)
+- [Software Check](#softare-check)
+- [GitHub Practice](#github-practice)
+- [Developer Tools](#developer-tools)
+- [Project Launch](#project-launch)
+- ([if there's extra time](#fun-things-to-do))
+
+---
+
+## Welcome to Hack Your Future
+
+
+
+[TOP](#week-1-sunday-class)
+
+---
+
+## Software Check
+
+[TOP](#week-1-sunday-class)
+
+---
+
+## GitHub Practice
+[TOP](#week-1-sunday-class)
+
+---
+
+## Developer Tools
+[TOP](#week-1-sunday-class)
+
+---
+
+## Project Launch
+[TOP](#week-1-sunday-class)
+
+---
+
+## Fun Things to Do
+[TOP](#week-1-sunday-class)
+
+---
+
+
+https://github.com/janke-learning/pull-requesting
+
 
 # Exercises
-
-Exercises made by [Niels Gregersen](https://github.com/senner007)
-
-## Exercise 1
-Create web page where you introduce yourself. It should only have a headline, an image and some text.
-- Create an index.html file with only the basic structure: 
-
-``` 
-<!DOCTYPE html>
-<html>
-    <head>
-    <title>About me</title>
-    </head>
-
-    <body>
-
-    </body>
-</html>
-```
-- Accomplish the above task without styling any of the elements
-- Add inline styles.
-- Add a reference to an external css file and transfer the styling to this file.
-
-Does the image have an alt attribute? If not, add one.
-[The alt Attribute](https://www.w3schools.com/html/html_images.asp)
-
-## Exercise 2
-
-Create and index.html with the follow hierarchy:
-
-```
-<div id="container">
-    <div>
-        <p>
-            First p element in first div child
-        </p>
-        <p class="cool-style">
-            Second p element in first div child
-        </p>
-    </div>
-    <div>
-        <ul>
-            <li>
-                First li element in second div child
-            </li>
-            <li>
-                Second li element in second div child
-            </li>
-        </ul>
-    </div>
-    <div>
-        <ul>
-            <li>
-                Li element in third div child
-            </li>
-        </ul>
-        <p class="cool-style">
-            P element in third div child
-        </p>
-    </div>
-</div>
-
-```
-Describe the hierarchy to the person sitting next to you. Draw a visual representation of the hierarchy
-
-Create an external main.css file and add a reference in the index.html.
-Do not add ids or classes to the tags. Now add the following specific styles:
-
-- select all elements. Add blue font color
-- select all li elements. Add red font color
-- select the second p element in the first div child. Add green color to the font. Hint: use the nth-child selector 
-- select the li element in the third div child. remove the dot
-- select the elements that have a class of 'cool-style'. Add some cool styling. 
-
-
-Now add your own improved styles so the hierarchy becomes visible/obvious to the viewer.
-
-## Exercise 3
-
-Create an index.html with elements in the depicted hierarchy. Add ids and classes.
-
-![alt text](https://github.com/senner007/temp/blob/master/Hierarchy-1.png "Logo Title Text 1")
-
-
-## Exercise 4
-
-You have been hired to create a website for at company. It has to have the structure that is depicted below. Hint : use the float property
-
-![alt text](https://github.com/senner007/temp/blob/master/img_sem_elements.png "Logo Title Text 1")
-
-- use div tags only
-- use semantic tags
-  
-## Exercise optional 1
-
-Play the game called CSS Diner : https://flukeout.github.io/
-
-## Exercise optional 2
-
-Get a head start on week 2. Learn flex-box!
-Go to https://flexboxfroggy.com/
-
-
-Exercises made by [Niels Gregersen](https://github.com/senner007)
