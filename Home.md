@@ -12,7 +12,7 @@ So since this is your first module, what can you expect the next three weeks?
 
 | Week | Learning Objectives | Lesson Plan | Project
 | ---- | ----- | ---- |----------|
-| 1. | - Cloning, Pushing & pulling <br> - Pull Requests <br> - HTML & CSS foundations <br> - Incremental Development <br> - Homework submission workflow | - Welcome! <br> - Software Check <br> - GitHub Practice <br> - Project Launch | Human-Intelligence TicTacToe Board |
+| 1. | - Cloning, Pushing & pulling <br> - Pull Requests <br> - HTML & CSS foundations <br> - Incremental Development <br> - Homework submission workflow | - Welcome! <br> - Software Check <br> - GitHub Practice <br> - opening the dev tools <br> - Project Launch | Human-Intelligence TicTacToe Board |
 | 2. | - Using the Developer Tools <br> - Inspecting the DOM <br> - Correctly applying CSS | - Week 1 project review <br> - GitHub Practice <br> - DevTools Practice <br> - Homework Launch | Replicate the DuckDuckGo home page |
 | 3. | - Master the first two week's objectives | - Week 2 project review <br> - GitHub Practice <br> - DevTool Practice <br> - Homework Launch   | (something with HTML5 forms) |
 
