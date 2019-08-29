@@ -13,7 +13,7 @@ So since this is your first module, what can you expect the next three weeks?
 | Week | Learning Objectives | Lesson Plan | Project
 | ---- | ----- | ---- |----------|
 | 1. | - Cloning, Pushing & pulling <br> - Pull Requests <br> - HTML & CSS foundations <br> - Incremental Development <br> - Homework submission workflow | - Welcome! <br> - Software Check <br> - GitHub Practice <br> - Project Launch | Human-Intelligence TicTacToe Board |
-| 2. | - Using the Developer Tools <br> - Inspecting and Replicating websites <br> - Correctly applying CSS | - Week 1 project review <br> - GitHub Practice <br> - DevTools Practice <br> - Homework Launch | Replicate the DuckDuckGo home page |
+| 2. | - Using the Developer Tools <br> - Inspecting the DOM <br> - Correctly applying CSS | - Week 1 project review <br> - GitHub Practice <br> - DevTools Practice <br> - Homework Launch | Replicate the DuckDuckGo home page |
 | 3. | - Master the first two week's objectives | - Week 2 project review <br> - GitHub Practice <br> - DevTool Practice <br> - Homework Launch   | (something with HTML5 forms) |
 
 Please get yourself familiar with this module by navigating your way through the files in this wiki and the homework [in the repository](https://github.com/be-hacking-hyf/html-css-github). Kind note: make sure to read assignment requirements properly for handing them in, in the end this saves both you and your teacher a lot of time. If you have any questions or something is not entirely clear ¯\\\_(ツ)_/¯, please ask/comment on Slack!
