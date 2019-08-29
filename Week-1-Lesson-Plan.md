@@ -15,7 +15,7 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 - [Software Check](#softare-check)
 - [GitHub Practice](#github-practice)
 - [Developer Tools](#developer-tools)
-- [Project Launch](#project-launch)
+- [Homework Launch](#Homework-launch)
 - ([if there's extra time](#fun-things-to-do))
 
 ---
@@ -44,7 +44,10 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 
 ---
 
-## Project Launch
+## Homework Launch
+
+https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios
+
 [TOP](#week-1-sunday-class)
 
 ---
