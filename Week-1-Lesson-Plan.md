@@ -30,6 +30,7 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 
 ## Software Check
 
+(set up ssh for github)
 [TOP](#week-1-sunday-class)
 
 ---
