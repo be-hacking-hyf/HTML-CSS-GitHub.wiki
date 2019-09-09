@@ -41,18 +41,25 @@ You should all have these softwares installed on your computers:
 
 > Does everyone have a GitHub account?
 
+Here are few practice workflows you can step through. Expect this all to take at least 45 (very well spent!) minutes:
 * Creating a New Repository & using GitHub Pages
     1. [create a new repository](https://help.github.com/en/articles/creating-a-new-repository) with a README.md
-    1. [turn on github pages](https://help.github.com/en/articles/creating-a-new-repository) and see the live site!
+    1. [turn on github pages](https://help.github.com/en/articles/creating-a-new-repository) and see the live site! (you might need to wait a minute for this to go live)
     1. [Create a new file](https://help.github.com/en/articles/creating-new-files) called "index.html" with some text in it 
     1. Check your GitHub Pages link again! (you might have to wait a minute to see the changes)
+* Forking a Repository:
+    1. fork [this repository](https://github.com/HackYourFutureBelgium/my-first-fork/settings) - (here's [a helpful link](https://help.github.com/en/articles/fork-a-repo))
+    1. [Turn on GitHub Pages](https://stackoverflow.com/questions/41253371/how-do-i-turn-a-repository-into-a-github-page) from the "settings" tab of your fork
+    1. Paste your fork's URL into the description of your repository
+    1. Check out your fork's "network" tab like in the last step of [Pull Requesting](./Pull-Requesting)
+    1. Check out [our main repository's](https://github.com/HackYourFutureBelgium/my-first-fork/settings) "network" tab like in the last step of [Pull Requesting](./Pull-Requesting)
+* [Practice Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) (do this twice if there's time!)
 * [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
     1. Create a new repository without a README
     2. Clone the repository with GitKraken
     3. Add a README.md and index.html in VSC
     4. Push your first commit to GitHub with GitKraken
     5. Turn on GitHub Pages in your new repository
-* [Practice Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) (do this twice if there's time!)
 
 [TOP](#week-1-sunday-class)
 
