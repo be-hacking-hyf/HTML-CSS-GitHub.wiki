@@ -52,7 +52,7 @@ You should all have these softwares installed on your computers:
     3. Add a README.md and index.html in VSC
     4. Push your first commit to GitHub with GitKraken
     5. Turn on GitHub Pages in your new repository
-* [PracticePull Requesting](https://github.com/HackYourFutureBelgium/pull-requesting) (do this twice if there's time!)
+* [PracticePull Requesting](https://github.com/HackYourFutureBelgium/git-github-lesson-plans/wiki/Pull-Requesting) (do this twice if there's time!)
 
 [TOP](#week-1-sunday-class)
 
