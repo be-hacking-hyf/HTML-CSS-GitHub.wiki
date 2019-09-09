@@ -24,6 +24,7 @@ Some great tutorials for practicing and mastering the basics:
     * [Create a Website for Beginners](https://www.youtube.com/watch?v=kMT54MPz9oE)(FCC)
     * [HTML Crash Course for Absolute Beginners](https://www.youtube.com/watch?v=UB1O30fR-EE)(Traversy)
 * Common Mistakes
+    * [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS)
     * [csulb](http://web.csulb.edu/divisions/students/dss/accessibility/web/webaim-12comm.html)
     * [tips and tricks HQ](https://www.tipsandtricks-hq.com/10-common-html-mistakes-to-avoid-1980)
     * [the server side](https://www.theserverside.com/tip/The-10-most-common-and-avoidable-HTML5-mistakes)
