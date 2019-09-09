@@ -29,6 +29,7 @@ Some great tutorials for practicing and mastering the basics:
     * [tips and tricks HQ](https://www.tipsandtricks-hq.com/10-common-html-mistakes-to-avoid-1980)
     * [the server side](https://www.theserverside.com/tip/The-10-most-common-and-avoidable-HTML5-mistakes)
     * [HTML5 doctor](http://html5doctor.com/avoiding-common-html5-mistakes/) (more advanced)
+    * [self-closing tags](http://xahlee.info/js/html5_non-closing_tag.html)
 
 
 
