@@ -11,4 +11,4 @@
   * [Prep Work](Week-3-Prep)
   * [Lesson Plan](Week-3-Lesson-Plan)
   * [Homework](Week-3-Homework)
-* [Helpful Links](Helpful-Links)  
+* [Helpful Resources](Helpful-Resources)  
