@@ -15,16 +15,18 @@ Read about [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5
 - [MDN - CSS box model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model)
 
 
-## Step 2: Assignment
-1. Send a pull request with your markdown bio to the class-6 repository. [instructions are right here](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios)
+## Step 2: The Assignment
+1. Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your repo)
 2. Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
-3. Complete these steps of [LearnGitBranching](https://learngitbranching.js.org/)
+    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
+3. Begin studying these steps of [LearnGitBranching](https://learngitbranching.js.org/)
     * Main/Intro steps 1, 2 & 3
     * Remote/Push & Pull steps 1, 2, 3 & 4
-    * This assignment is on the honor system. You're only hurting yourself if you don't complete it!
+    * (This assignment is on the honor system. You're only hurting yourself if you don't complete it!)
 
 ## Hand in Homework:
-- You can find the instructions for handing the project [right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
+
+When you've finished the project and your bio, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
 
 You are now done with the first homework at Hack Your Future. You should be proud of yourself!<br><br> ![Proud](https://media.giphy.com/media/xSM46ernAUN3y/giphy.gif)
 
