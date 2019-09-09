@@ -57,8 +57,9 @@ You should all have these softwares installed on your computers:
 
 The concept of Incremental Development is pretty simple, it will take some discipline to apply it in practice and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze.
 
-Let's take a look through the [Example Project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/finished-project-feedback-form) to see what incremental development looks like.
-
+Let's take a look through the Example Project to see what incremental development looks like:
+* [source code](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/example-project-feedback-form)
+* [live demo](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/example-project-feedback-form/)
 
 [TOP](#week-1-sunday-class)
 
