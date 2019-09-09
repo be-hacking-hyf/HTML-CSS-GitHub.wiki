@@ -14,6 +14,7 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 - [Welcome!](#welcome-to-hack-your-future)
 - [Software Check](#softare-check)
 - [GitHub Practice](#github-practice)
+- [Incremental Development](#incremental-development)
 - [Developer Tools](#developer-tools)
 - [Homework Launch](#Homework-launch)
 - ([if there's extra time](#fun-things-to-do))
@@ -23,43 +24,71 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 ## Welcome to Hack Your Future
 
 
-
-[TOP](#week-1-sunday-class)
-
 ---
 
 ## Software Check
 
-(set up ssh for github)
+You should all have these softwares installed on your computers:
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [FireFox](https://www.mozilla.org/en-US/firefox/new/)
+* [GitKraken](https://www.gitkraken.com/)
+
 [TOP](#week-1-sunday-class)
 
 ---
 
 ## GitHub Practice
+
+> Does everyone have a GitHub account?
+
+* [Pull Requesting](https://github.com/HackYourFutureBelgium/pull-requesting)
+* [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+    1. Fork this repository
+    2. Clone it to your computer with GitKraken
+    3. Add a file "first-change.md" using Visual Studio Code
+    4. Commit the file with GitKraken
+    5. Push your changes to GitHub with GitKraken
+
+[TOP](#week-1-sunday-class)
+
+---
+
+## Incremental Development
+
+The concept of Incremental Development is pretty simple, it will take some discipline to apply it in practice and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze.
+
+Let's take a look through the [Example Project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/finished-project-feedback-form) to see what incremental development looks like.
+
+
 [TOP](#week-1-sunday-class)
 
 ---
 
 ## Developer Tools
+
+[Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
+* We'll see this again in more depth next week
+* This week the goal is to learn how to open the inspector and find something on the screen in the DOM
+
 [TOP](#week-1-sunday-class)
 
 ---
 
 ## Homework Launch
 
-https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios
+1. [PR your personal bio to the class repo](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios)
+2. [week 1 HTML & CSS project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
+    * Has everyone cloned this repo?
+    * Does everyone know which folder they need to complete?
+  
+
 
 [TOP](#week-1-sunday-class)
 
 ---
 
 ## Fun Things to Do
-[TOP](#week-1-sunday-class)
-
----
 
 
-https://github.com/janke-learning/pull-requesting
 
 
-# Exercises
