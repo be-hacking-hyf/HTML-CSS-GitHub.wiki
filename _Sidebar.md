@@ -18,4 +18,4 @@ Week 3
 * [Lesson Plan](Lesson-Plan-wk-3)
 * [Homework](Homework-wk-3)
 
-[Reference Materials](Reference-Materials)   
+[Helpful Resources](Helpful-Resources)   
