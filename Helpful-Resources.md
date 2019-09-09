@@ -2,9 +2,12 @@
 
 
 __Using Git & GitHub__
+* [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
 * [LearnGitBranching](https://learngitbranching.js.org/) (the best way to learn git)
 * [pushing and pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+* [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
 * [in-depth & approachable video](https://www.youtube.com/watch?v=3m7BgIvC-uQ)
+* ([resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md))
 
 __Games to learn Terminal__
 * [Terminus](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
