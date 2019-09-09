@@ -1,3 +1,12 @@
+
+
+3. Continue studying these steps of [LearnGitBranching](https://learngitbranching.js.org/)
+    * Main/Intro steps 1, 2 & 3
+    * Remote/Push & Pull steps 1, 2, 3 & 4
+    * (This assignment is on the honor system. You're only hurting yourself if you don't complete it!)
+
+---
+
 # Homework week 2
 
 Some readings that may help you with your homework:
