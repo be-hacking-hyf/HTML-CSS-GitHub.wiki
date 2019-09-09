@@ -1,11 +1,10 @@
 
 
 
-__The Best Way to Learn Git__
-* [LearnGitBranching](https://learngitbranching.js.org/)
-
-__Using GitKraken__
-* [pushing and pulling](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+__Using Git & GitHub__
+* [LearnGitBranching](https://learngitbranching.js.org/) (the best way to learn git)
+* [pushing and pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+* [in-depth & approachable video](https://www.youtube.com/watch?v=3m7BgIvC-uQ)
 
 __Games to learn Terminal__
 * [Terminus](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
