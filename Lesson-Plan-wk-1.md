@@ -41,13 +41,18 @@ You should all have these softwares installed on your computers:
 
 > Does everyone have a GitHub account?
 
-* [Pull Requesting](https://github.com/HackYourFutureBelgium/pull-requesting)
+* Creating a New Repository & using GitHub Pages
+    1. [create a new repository](https://help.github.com/en/articles/creating-a-new-repository) with a README.md
+    1. [turn on github pages](https://help.github.com/en/articles/creating-a-new-repository) and see the live site!
+    1. [Create a new file](https://help.github.com/en/articles/creating-new-files) called "index.html" with some text in it 
+    1. Check your GitHub Pages link again! (you might have to wait a minute to see the changes)
 * [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
-    1. Fork this repository
-    2. Clone it to your computer with GitKraken
-    3. Add a file "first-change.md" using Visual Studio Code
-    4. Commit the file with GitKraken
-    5. Push your changes to GitHub with GitKraken
+    1. Create a new repository without a README
+    2. Clone the repository with GitKraken
+    3. Add a README.md and index.html in VSC
+    4. Push your first commit to GitHub with GitKraken
+    5. Turn on GitHub Pages in your new repository
+* [PracticePull Requesting](https://github.com/HackYourFutureBelgium/pull-requesting) (do this twice if there's time!)
 
 [TOP](#week-1-sunday-class)
 
@@ -79,8 +84,11 @@ Let's take a look through the Example Project to see what incremental developmen
 
 1. [PR your personal bio to the class repo](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios)
 2. [week 1 HTML & CSS project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
-    * Has everyone cloned this repo?
-    * Does everyone know which folder they need to complete?
+    1. Fork this repository
+    2. Clone it to your computer with GitKraken
+    3. Add a "README.md" to the "week-1-project" folder using Visual Studio Code
+    4. Commit the file with GitKraken
+    5. Push your changes to GitHub with GitKraken
   
 
 
