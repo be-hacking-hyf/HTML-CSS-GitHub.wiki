@@ -1,14 +1,21 @@
-* [__HTML & CSS__](Home) 
-* [Week 1](Week-1)
-  * [Prep Work](Week-1-Prep)
-  * [Lesson Plan](Week-1-Lesson-Plan)
-  * [Homework](Week-1-Homework)
-* [Week 2](Week-2)
-  * [Prep Work](Week-2-Prep)
-  * [Lesson Plan](Week-2-Lesson-Plan)
-  * [Homework](Week-2-Homework)
-* [Week 3](Week-3)
-  * [Prep Work](Week-3-Prep)
-  * [Lesson Plan](Week-3-Lesson-Plan)
-  * [Homework](Week-3-Homework)
-* [Helpful Resources](Helpful-Resources)  
+[HTML, CSS & GitHub](Home)   
+
+Week 1
+* [Learning Objectives](Learning-Objectives-wk-1)  
+* [Prep Work](Prep-Work-wk-1)  
+* [Lesson Plan](Lesson-Plan-wk-1)  
+* [Homework](Homework-wk-1)  
+
+Week 2 
+* [Learning Objectives](Learning-Objectives-wk-2)  
+* [Prep Work](Prep-Work-wk-2)  
+* [Lesson Plan](Lesson-Plan-wk-2)
+* [Homework](Homework-wk-2)
+
+Week 3
+* [Learning Objectives](Learning-Objectives-wk-3)  
+* [Prep Work](Prep-Work-wk-3)  
+* [Lesson Plan](Lesson-Plan-wk-3)
+* [Homework](Homework-wk-3)
+
+[Reference Materials](Reference-Materials)   
