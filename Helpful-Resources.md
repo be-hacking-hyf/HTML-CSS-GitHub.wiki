@@ -1,0 +1,35 @@
+
+
+
+__The Best Way to Learn Git__
+* [LearnGitBranching](https://learngitbranching.js.org/)
+
+__Games to learn Terminal__
+* [Terminus](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
+
+__HTML & CSS__
+
+Are you still starting your projects with a blank page? [Don't do that!](https://www.sitepoint.com/a-basic-html5-template/)
+
+Some great tutorials for practicing and mastering the basics:
+* Open-Source courses
+    * [FCC: Responsive Web Design Certificate](https://learn.freecodecamp.org/).  This site is great for mastering the basics of HTML & CSS + design.  The exercises are clear *and* helpful, plus there is a great online community so there are many helpful posts and videos for each exercise. (PS. the [Applied Accessiblity](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility) exercises are assigned for homework by the end of this module!)
+    * [The Odin Project: HTML5 & CSS 3](https://www.theodinproject.com/courses/html5-and-css3). This is another great open source course that will help give some structure to your independent study. TOP is more project-oriented and pulls together resource from all over the internet to help set your study path.
+    * Both are great options, take a look at each and follow the one that helps you the most!
+* Video tutorials
+    * [Learn HTML5 and CSS3 From Scratch](https://www.youtube.com/watch?v=mU6anWqZJcc)(FCC)
+    * [Create a Website for Beginners](https://www.youtube.com/watch?v=kMT54MPz9oE)(FCC)
+    * [HTML Crash Course for Absolute Beginners](https://www.youtube.com/watch?v=UB1O30fR-EE)(Traversy)
+
+
+__Games to learn CSS__
+* [the CSS diner](https://flukeout.github.io/#)
+* learn flexbox
+  * [flexbox froggy](https://flexboxfroggy.com/)
+  * [grid garden](https://cssgridgarden.com/)
+  * [flexbox defense](http://www.flexboxdefense.com/)
+  * [flexbox zombies](https://mastery.games/p/flexbox-zombies)
+
+
+
+
