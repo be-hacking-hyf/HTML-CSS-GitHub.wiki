@@ -12,6 +12,9 @@ __Development Workflow__
   - [ ] In the Browser
     - [ ] Replicating websites with the help of Inspector
     - [ ] Editing live web pages with the Inspector
+  - [ ] Incremental Development
+    - [ ] Identifying user stories from complete web-sites
+    - [ ] Breaking projects into user stories
 
 __HTML & CSS__
 - [ ] The division of labor between HTML and CSS
