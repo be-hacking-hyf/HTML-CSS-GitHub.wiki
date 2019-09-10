@@ -1,21 +1,108 @@
-homework quesitons
-pr & github practice
+### Agenda
+* [Homework Review](#homework-review)
+* [GitHub Practice](#github-practice)
+* [Life Cycle of a Webpage](#life-cycle-of-a-webpage)
+* [Splitting User Stories](#splitting-user-stories)
+* [Homework Launch](#homework-launch)
 
-html5 page structuring tags
-  https://www.w3schools.com/html/html5_semantic_elements.asp
-  http://www.dwuser.com/education/content/an-introduction-to-the-html5-structural-elements/
-  https://www.htmlgoodies.com/html5/markup/developing-in-html5-with-the-new-structure-elements-the-basics.html
+---
+
+## Homework Review
+
+Don't be shy! If you had trouble with something, so did at least 5 of your classmates.
+
+[TOP](#agenda)
+
+---
+
+## GitHub Practice
+
+* Do some [Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) 
+* Practice [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+    1. Create a new repository with a README
+    1. Clone the repository with GitKraken
+    1. Open the new folder in Visual Studio Code
+    1. Add a new file called ```index.html```
+    1. Commit your changes with GitKraken
+    1. Push your changes with GitKraken
+    1. Turn on GitHub Pages to host he new file!
+* Try some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29/_edit)
+
+[TOP](#agenda)
+
+---
 
 
-http://hackyourfuture.be/inspecting-the-dom/
-  html -> dom -> rendered
+## Life Cycle of a Webpage
 
-practice breaking sites into user stories
-  https://tomato-timer.com/
-  form groups of 2-3 and do this:
-    identify 5 user stories on this site
-    place them in order of dependencies
-  get back together and discuss
-    
+How does your HTML & CSS become a live web page?  In 3 steps!
+1. __Source Code__: this is what you write in your code editor
+1. __The DOM__: This is what you inspect with the DevTools
+1. __Rendered Website__: This is what you see on your screen when you visit a web site
 
-homework launch
+Lets take another look at [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/) to see this in action:
+* These 3 examples are very helpful for understanding the web page life cycle: 
+    * [Basic without CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/without-css.html)
+    * [Basic with CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/with-css.html)
+    * [Tables](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/tables.html)
+* (Be sure to click on the "see it all side-by-side" button!)
+
+
+[TOP](#agenda)
+
+---
+
+## Splitting User Stories
+
+In last week's project, we gave you a table that told you how to develop your project in little pieces.  This week's project asks you to split it up yourself!  
+
+The first step to mastering the split is to practice asking and answering these questions:
+1. __What are the different components on the user interface?__
+1. __What interaction does each component enable a user to have with your website?__
+1. __How do these stories depend on each other?__
+1. __What is a logical order for building these stories?__
+
+
+Let's see these questions in action with a simple website:
+* [tomato timer!](https://tomato-timer.com/)  
+Here are some possible answers to these questions based on the Tomato Timer (but not the only answers! there are many ways to split a project):
+1. __What are the different components on the user interface?__
+    * There is a red button that says "stop"
+    * There is a white button that says "reset"
+    * There are some numbers
+    * There is a green button that says "start"
+1. __What interaction does each component enable a user to have with your website?__
+    * A user can stop the count-down without resetting the time
+    * A user can stop the count-down and set it back to 25:00
+    * A user can see how much time is left
+    * A user can start (or restart!) the count-down
+1. __How do these stories depend on each other?__
+    * You can't stop a count-down unless it is started
+    * It is not practical to be able to reset the count-down every time you want to stop it
+    * You can see how much time is left without being able to start the timer (even if this isn't very useful :)
+    * There is no point to have a count-down until there is a time to see
+1. __What is a logical order for building these stories?__
+    1. A user can see how much time is left
+    1. A user can start (or restart!) the count-down
+    1. A user can stop the count-down without resetting the time
+    1. A user can stop the count-down and set it back to 25:00
+
+__Your Turn!__
+
+Split into groups of 2-3 and study [this silly website](http://www.countonemillion.com/).  Identify 4 user stories and answer these four questions. Be prepared to present for the rest of class!
+1. __What are the different components on the user interface?__
+1. __What interaction does each component enable a user to have with your website?__
+1. __How do these stories depend on each other?__
+1. __What is a logical order for building these stories?__
+
+
+
+> [Here's another worked example to study for inspiration](https://github.com/elewa-student/User-Centered-Development)
+
+[TOP](#agenda)
+
+---
+
+## Homework Launch
+
+[TOP](#agenda)
