@@ -28,6 +28,10 @@ Some great resources for practicing and mastering the basics:
     * [Learn HTML5 and CSS3 From Scratch](https://www.youtube.com/watch?v=mU6anWqZJcc)(FCC)
     * [Create a Website for Beginners](https://www.youtube.com/watch?v=kMT54MPz9oE)(FCC)
     * [HTML Crash Course for Absolute Beginners](https://www.youtube.com/watch?v=UB1O30fR-EE)(Traversy)
+* HTML5 Semantic Tags 
+    * [dwuser](http://www.dwuser.com/education/content/an-introduction-to-the-html5-structural-elements/)
+    * [htmlgoodies](https://www.htmlgoodies.com/html5/markup/developing-in-html5-with-the-new-structure-elements-the-basics.html)
+    * [w3schools](https://www.w3schools.com/html/html5_semantic_elements.asp)
 * Common Mistakes
     * [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS)
     * [csulb](http://web.csulb.edu/divisions/students/dss/accessibility/web/webaim-12comm.html)
