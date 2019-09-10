@@ -33,12 +33,13 @@ Please get yourself familiar with this module by navigating your way through the
 
 ## Learning goals for this module:
 
-__GitHub & Development Workflow__
+__Development Workflow__
 * Cloning, pushing & pulling with a git client
 * Forking & Pull Requests
 * GitHub Issues
 * Inspecting with the browser Developer Tools
 * Planned and incremental development
+* Navigation and simple changes from command line
 
 __HTML & CSS__
 * Basic understanding of HTML and CSS  
