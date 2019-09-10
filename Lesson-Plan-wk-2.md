@@ -1,8 +1,1 @@
 http://hackyourfuture.be/inspecting-the-dom/
-
-replicating websites with the inspector
-  https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Inspect_and_select_colors - the same colors
-  https://www.lifewire.com/copy-image-web-address-url-1174175 - the same images
-  href="https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/ - the same font
-start the homework together in class
-  https://duckduckgo.com/
