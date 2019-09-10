@@ -19,6 +19,10 @@ __Development Workflow__
     - [ ] Opening .html files
     - [ ] Opening the inspector
     - [ ] Finding pieces of a site in the inspector
+ - [ ] Incremental Development
+    - [ ] Developing from user stories
+    - [ ] Saving steps of a project individually
+
 
 __HTML & CSS__
 - [ ] The division of labor between HTML and CSS
