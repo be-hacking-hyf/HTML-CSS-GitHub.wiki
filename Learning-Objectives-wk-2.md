@@ -19,6 +19,6 @@ __Development Workflow__
 __HTML & CSS__
 - [ ] The division of labor between HTML and CSS
  - [ ] More HTML:
-    - [ ] HTML5 Semantic Elements
+    - [ ] Correctly applying HTML5 Semantic Elements
  - [ ] Introduction to CSS:
     - [ ] Responsive Design
