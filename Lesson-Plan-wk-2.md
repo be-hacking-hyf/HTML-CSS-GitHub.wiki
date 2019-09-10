@@ -1,1 +1,6 @@
 http://hackyourfuture.be/inspecting-the-dom/
+
+html5 page structuring tags
+  https://www.w3schools.com/html/html5_semantic_elements.asp
+  http://www.dwuser.com/education/content/an-introduction-to-the-html5-structural-elements/
+  https://www.htmlgoodies.com/html5/markup/developing-in-html5-with-the-new-structure-elements-the-basics.html
