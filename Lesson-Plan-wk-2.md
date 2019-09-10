@@ -26,7 +26,7 @@ Don't be shy! If you had trouble with something, so did at least 5 of your class
     1. Commit your changes with GitKraken
     1. Push your changes with GitKraken
     1. Turn on GitHub Pages to host he new file!
-* Try some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29/_edit)
+* Try some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
 
 [TOP](#agenda)
 
