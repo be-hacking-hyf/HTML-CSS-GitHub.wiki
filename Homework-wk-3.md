@@ -11,6 +11,11 @@
         * Complete through ```11 Man pages``` in the interactive [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
         * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to help you learn command line
 
+---
 
 
-![Get to work](https://media.giphy.com/media/3og0ITQOC5wlyk8ffy/giphy.gif)
+## Hand in Homework:
+
+When you've finished and Pull Requested'd the week 2 project let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
+
+You are now done with the second homework at Hack Your Future. You should be proud of yourself!<br><br> ![Proud](https://media.giphy.com/media/xSM46ernAUN3y/giphy.gif)
