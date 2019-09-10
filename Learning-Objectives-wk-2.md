@@ -10,7 +10,7 @@ __Development Workflow__
     - [ ] Linting 
     - [ ] LiveServer
   - [ ] In the Browser
-    - [ ] Keep practicing with the inspector!
+    - [ ] The life cycle of an HTML & CSS webpage
   - [ ] Incremental Development
     - [ ] Identifying user stories from complete web-sites
     - [ ] Breaking projects into user stories
