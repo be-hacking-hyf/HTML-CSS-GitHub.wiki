@@ -2,8 +2,9 @@
 
 
 __Using Git & GitHub__
-* the trifecta
-    1. [LearnGitBranching](https://learngitbranching.js.org/) (build a visual understanding of what happens inside git)
+* [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
+* [LearnGitBranching](https://learngitbranching.js.org/) (build a visual understanding of what happens inside git)
+* The best resources for transitioning from GitKraken to the terminal
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
     1. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
 * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
