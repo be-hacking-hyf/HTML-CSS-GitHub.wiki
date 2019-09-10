@@ -2,18 +2,17 @@
 
 
 __Using Git & GitHub__
-* great video series
-    * [net Ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
-    * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4) 
-    * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
+* the trifecta
+    1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
+    2. [LearnGitBranching](https://learngitbranching.js.org/) (build a visual understanding of what happens inside git)
+    3. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
 * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
-* [LearnGitBranching](https://learngitbranching.js.org/) (the best way to learn git)
-* [pushing and pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
+* video series: [net Ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR), [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4), [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
 * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
-* [in-depth & approachable video](https://www.youtube.com/watch?v=3m7BgIvC-uQ)
+* [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (+1)
 * ([resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md))
-* [git-it](https://github.com/jlord/git-it-electron/) (very helpful tutorial for transitioning from GitKraken to the terminal)
-* [ungit](https://github.com/FredrikNoren/ungit) (a great tool for using git, once you're familiar with command line)
+
+
 
 
 __HTML & CSS__
