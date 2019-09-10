@@ -17,7 +17,6 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 - [Incremental Development](#incremental-development)
 - [Developer Tools](#developer-tools)
 - [Homework Launch](#Homework-launch)
-- ([if there's extra time](#fun-things-to-do))
 
 ---
 
@@ -101,9 +100,6 @@ Let's take a look through the Example Project to see what incremental developmen
 
 [TOP](#week-1-sunday-class)
 
----
-
-## Fun Things to Do
 
 
 
