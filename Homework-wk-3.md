@@ -1,5 +1,30 @@
 ## Homework Week 3
 
+## Assignment:
+
+1. Things to submit:
+    * Complete [the week 3 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-3-project)
+        * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
+    * Complete all [Responsive Web Design](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility) exercises in the ```module-exercises``` folder of your homework.
+        * You can submit this in the same Pull Request as your project
+2. Things to study:
+    * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
+    * Continue practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
+    * Begin practicing Command Line (you'll be expected to use it in JS 1!)
+        * Complete through ```11 Man pages``` in the interactive [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
+        * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's game to help you practice command line
+
+
+
+
+
+
+
+---
+---
+---
+
+
 In the folder “wireframes” you find wireframes for a signup flow for a website that finds special deals on clothes, handbags and accesories based on users personal preferences.
 
 The signup form is fairly complex and broken into 4 steps in order not to scare away users.
