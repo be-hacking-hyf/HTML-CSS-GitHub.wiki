@@ -24,6 +24,7 @@ Some great resources for practicing and mastering the basics:
 * great references
     * [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
     * the FCC guide: [HTML](https://guide.freecodecamp.org/html), [Accessiblity](https://guide.freecodecamp.org/accessibility)
+    * [Semantic Tags (video)](https://www.youtube.com/watch?v=rKcAjg9wC5I)
     * [CSS reference](http://cssreference.io/)
     * [MDN - Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
     * [CSS-tricks - CSS Properties](https://css-tricks.com/almanac/properties/)
