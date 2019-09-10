@@ -2,6 +2,10 @@
 
 
 __Using Git & GitHub__
+* great video series
+    * [net Ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
+    * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4) 
+    * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
 * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
 * [LearnGitBranching](https://learngitbranching.js.org/) (the best way to learn git)
 * [pushing and pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
