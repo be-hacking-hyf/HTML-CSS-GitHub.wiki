@@ -6,6 +6,10 @@ github practice
   pr's 
   collaboration
 
+what is the terminal?
+  for now, just an overview
+  in JS1 you'll be expected to use it more often
+
 start the homework together in class
   https://duckduckgo.com/
   replicating websites with the inspector
