@@ -10,8 +10,7 @@ __Development Workflow__
     - [ ] Linting 
     - [ ] LiveServer
   - [ ] In the Browser
-    - [ ] Replicating websites with the help of Inspector
-    - [ ] Editing live web pages with the Inspector
+    - [ ] Keep practicing with the inspector!
   - [ ] Incremental Development
     - [ ] Identifying user stories from complete web-sites
     - [ ] Breaking projects into user stories
