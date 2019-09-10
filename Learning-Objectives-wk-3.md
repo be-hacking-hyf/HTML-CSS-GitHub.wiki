@@ -10,10 +10,11 @@ __Development Workflow__
   - [ ] In the Browser
     - [ ] Replicating websites with the help of Inspector
     - [ ] Editing live web pages with the Inspector
-  - [ ] Incremental Development
-    - [ ] Keep practicing identifying user stories! (every time you use a web site ;)
   - [ ] Command Line
     - [ ] Using basic commands to replicate a directory
+- [ ] Incremental Development
+  - [ ] Keep practicing identifying user stories! (every time you use a web site ;)
+
 
 __HTML & CSS__
 - [ ] The division of labor between HTML and CSS
