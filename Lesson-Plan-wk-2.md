@@ -90,7 +90,7 @@ Here are some possible answers to these questions based on the Tomato Timer (but
 
 __Your Turn!__
 
-Split into groups of 2-3 and study [this silly website](http://www.countonemillion.com/).  Identify 4 user stories and answer these four questions. Be prepared to present for the rest of class!
+Split into groups of 2-3 and study [this silly website](http://www.countonemillion.com/).  Choose 4 UI components (a button, an input, some text, ...) and answer the four questions as demonstrated above. Be prepared to present for the rest of class!
 1. __What are the different components on the user interface?__
 1. __What interaction does each component enable a user to have with your website?__
 1. __How do these stories depend on each other?__
