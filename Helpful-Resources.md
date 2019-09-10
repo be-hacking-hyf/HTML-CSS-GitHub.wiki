@@ -28,6 +28,9 @@ Some great resources for practicing and mastering the basics:
     * [MDN - Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
     * [CSS-tricks - CSS Properties](https://css-tricks.com/almanac/properties/)
     * [MDN - CSS box model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model)
+    * [Media queries](https://css-tricks.com/css-media-queries/)
+    * [The 30 CSS Selectors You Must Memorize](https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
+    * [Article about multiple ways to select classes and id's](https://css-tricks.com/multiple-class-id-selectors)
 * Open-Source courses
     * [FCC: Responsive Web Design Certificate](https://learn.freecodecamp.org/).  This site is great for mastering the basics of HTML & CSS + design.  The exercises are clear *and* helpful, plus there is a great online community so there are many helpful posts and videos for each exercise. (PS. the [Applied Accessiblity](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility) exercises are assigned for homework by the end of this module!)
     * [The Odin Project: HTML5 & CSS 3](https://www.theodinproject.com/courses/html5-and-css3). This is another great open source course that will help give some structure to your independent study. TOP is more project-oriented and pulls together resource from all over the internet to help set your study path.
