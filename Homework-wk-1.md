@@ -1,19 +1,8 @@
-## Homework Week 1
 
 ## Step 1: Read and watch
 #### Good learning practices
 ![Watching television](https://media.giphy.com/media/Sb7WSbjHFNIL6/giphy.gif)<br>
 Before you start check out this [video](http://www.learningscientists.org/videos/) and/or this [article](https://www.cultofpedagogy.com/learning-strategies/) about good learning practices.
-
-#### HTML5
-Read about [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5)
-
-#### CSS:
-- [CSS reference](http://cssreference.io/)
-- [MDN - Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
-- [CSS-tricks - CSS Properties](https://css-tricks.com/almanac/properties/)
-- [MDN - CSS box model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model)
-
 
 ## Step 2: The Assignment
 
