@@ -12,9 +12,9 @@ __Using Git & GitHub__
 * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
 * [in-depth & approachable video](https://www.youtube.com/watch?v=3m7BgIvC-uQ)
 * ([resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md))
+* [git-it](https://github.com/jlord/git-it-electron/) (very helpful tutorial for transitioning from GitKraken to the terminal)
+* [ungit](https://github.com/FredrikNoren/ungit) (a great tool for using git, once you're familiar with command line)
 
-__Games to learn Terminal__
-* [Terminus](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
 
 __HTML & CSS__
 
@@ -55,5 +55,8 @@ __Games to learn CSS__
   * [flexbox zombies](https://mastery.games/p/flexbox-zombies)
 
 
-
+__Learning Command Line__
+* [Terminus: a super helpful game](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
+* [relative vs. absolute paths](https://www.youtube.com/watch?v=ephId3mYu9o)
+* [a good reference](https://github.com/HackYourFuture/CommandLine)
 
