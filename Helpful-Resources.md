@@ -3,9 +3,9 @@
 
 __Using Git & GitHub__
 * the trifecta
+    1. [LearnGitBranching](https://learngitbranching.js.org/) (build a visual understanding of what happens inside git)
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
-    2. [LearnGitBranching](https://learngitbranching.js.org/) (build a visual understanding of what happens inside git)
-    3. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
+    1. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
 * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
 * video series: [net Ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR), [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4), [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
 * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
