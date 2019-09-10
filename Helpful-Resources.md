@@ -14,7 +14,9 @@ __Using Git & GitHub__
 * ([resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md))
 
 
-
+__Incremental Development__
+* [Agile Development by Cartoon](https://www.youtube.com/watch?v=Z9QbYZh1YXY&list=PLBUu5aGDLKnbeEx8U-5r436bw6p9wv1rS)
+* [Splitting User Stories](https://www.youtube.com/watch?v=EDT0HMtDwYI)
 
 __HTML & CSS__
 
