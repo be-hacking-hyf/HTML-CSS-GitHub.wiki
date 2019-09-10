@@ -16,13 +16,16 @@ Read about [HTML5](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5
 
 
 ## Step 2: The Assignment
-1. Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your repo)
-2. Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
+
+1. Things to submit:
+    * Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your repo)
+    * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
     * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
-3. Begin studying these steps of [LearnGitBranching](https://learngitbranching.js.org/)
-    * Main/Intro steps 1, 2 & 3
-    * Remote/Push & Pull steps 1, 2, 3 & 4
-    * (This assignment is on the honor system. You're only hurting yourself if you don't complete it!)
+2. Things to study:
+    * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
+    * Start these steps of [LearnGitBranching](https://learngitbranching.js.org/): Main/Intro steps 1, 2 & 3.  Remote/Push & Pull steps 1, 2, 3 & 4
+    * Complete up through [The Footer Landmark](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-screen-reader-navigation-easier-with-the-footer-landmark) in the ```module-exercises``` folder of your homework
+
 
 ## Hand in Homework:
 
