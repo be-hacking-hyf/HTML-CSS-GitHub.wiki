@@ -8,7 +8,10 @@ github practice
 
 what is the terminal?
   for now, just an overview
-  in JS1 you'll be expected to use it more often
+  in JS1 you'll be expected to use it for homework submission
+  and you'll _have_ to use it to test your js exercises
+  replicate this folder structure (in a code-along) using smith-unna: https://github.com/HackYourFutureBelgium/replicate-this-from-command-line
+
 
 start the homework together in class
   https://duckduckgo.com/
