@@ -25,7 +25,7 @@ Since this is your first module, what can you expect the next three weeks?
 | ---- | ----- |
 | 1. | - Cloning, Pushing & pulling <br> - Pull Requests <br> - HTML & CSS foundations <br> - Incremental Development <br> - Homework submission workflow |
 | 2. | - Using the Developer Tools <br> - Inspecting the DOM <br> - Correctly applying CSS |
-| 3. | - Master the first two week's objectives |
+| 3. | - Master the first two week's objectives <br> - what is the terminal? |
 
 Please get yourself familiar with this module by navigating your way through the files in this wiki and the homework [in the repository](https://github.com/be-hacking-hyf/html-css-github). Kind note: make sure to read assignment requirements properly for handing them in, in the end this saves both you and your teacher a lot of time. If you have any questions or something is not entirely clear ¯\\\_(ツ)_/¯, please ask/comment on Slack!
 
