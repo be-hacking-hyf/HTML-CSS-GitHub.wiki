@@ -17,12 +17,16 @@ Some readings that may help you with your homework:
 
 
 ## Assignment:
-![](https://media.giphy.com/media/3o6MbdxnLWKRuE1RxS/giphy.gif)
-- Recreate the website from [this design](https://i.imgur.com/Lv2IGgf.jpg)
-- The website must be responsive and as the design above is the desktop layout you will need to build it so the above design will collapse to [this mobile layout](https://imgur.com/a/shzBr) (same design, new layout).
-- Make sure to approximate the given design as close as you can. Imagine that you are doing it for a customer and the customer has already approved the design, so you are not allowed to change it.
-- You are allowed to find logos of your own choice, though. You can use jpg, png or even svg images. If you need help finding good quality icons you can try [Iconfinder.com](http://iconfinder.com). Keep images in a separate folder.
- - BEFORE you hand it in, read [the Style guide](http://www.w3schools.com/html/html5_syntax.asp) again and check your files against the [HTML validator](https://validator.w3.org/)
+
+1. Things to submit:
+    * Complete [the week 2 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-2-project)
+    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
+2. Things to study:
+    * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
+    * Finish these steps of [LearnGitBranching](https://learngitbranching.js.org/): Main/Intro steps 1, 2 & 3.  Remote/Push & Pull steps 1, 2, 3 & 4
+    * Complete up through [Screen Reader Only](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-elements-only-visible-to-a-screen-reader-by-using-custom-css) in the ```module-exercises``` folder of your homework
+
+
 
 
 ## Hand in Homework:
