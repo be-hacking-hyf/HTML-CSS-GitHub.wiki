@@ -54,11 +54,13 @@ Here are few practice workflows you can step through. Expect this all to take at
     1. Check out [our main repository's](https://github.com/HackYourFutureBelgium/my-first-fork/settings) "network" tab like in the last step of [Pull Requesting](./Pull-Requesting)
 * [Practice Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) (do this twice if there's time!)
 * [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
-    1. Create a new repository without a README
-    2. Clone the repository with GitKraken
-    3. Add a README.md and index.html in VSC
-    4. Push your first commit to GitHub with GitKraken
-    5. Turn on GitHub Pages in your new repository
+    1. Create a new repository with a README
+    1. Clone the repository with GitKraken
+    1. Open the new folder in Visual Studio Code
+    1. Add a new file called ```index.html```
+    1. Commit your changes with GitKraken
+    1. Push your changes with GitKraken
+    1. Turn on GitHub Pages to host he new file!
 
 [TOP](#week-1-sunday-class)
 
