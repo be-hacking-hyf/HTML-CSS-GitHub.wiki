@@ -64,7 +64,8 @@ The first step to mastering the split is to practice asking and answering these 
 
 
 Let's see these questions in action with a simple website:
-* [tomato timer!](https://tomato-timer.com/)  
+* [tomato timer!](https://tomato-timer.com/)   
+
 Here are some possible answers to these questions based on the Tomato Timer (but not the only answers! there are many ways to split a project):
 1. __What are the different components on the user interface?__
     * There is a red button that says "stop"
