@@ -1,6 +1,3 @@
-# Week 1
-
-## Learning goals
 
 __Development Workflow__
 - [ ] On GitHub
@@ -8,12 +5,12 @@ __Development Workflow__
   - [ ] Sending a Pull Request
   - [ ] Using GitHub Issues
 - [ ] Working Locally
-  - [ ] With a Git Client
+  - [ ] With a Git Client (ie. GitKraken)
     - [ ] Cloning a repository
     - [ ] Committing changes
     - [ ] Pushing to GitHub
     - [ ] Pulling from GitHub
-  - [ ] With a Text Editor (like VSC)
+  - [ ] With a Text Editor (ie. Visual Studio)
     - [ ] Loading a folder into the workspace
     - [ ] Using correct file extensions
     - [ ] Saving frequently!
@@ -30,9 +27,9 @@ __HTML & CSS__
     - [ ] Indentation
     - [ ] Semantic elements
     - [ ] Paragraphs, links, images, lists
+    - [ ] Linking to external CSS
  - [ ] Introduction to CSS:
     - [ ] Where can we write it and what difference does that make?
     - [ ] Selectors (id, class, element type), properties
     - [ ] How to structure a CSS file
     - [ ] Naming things
- - [ ] External files: relative and absolute paths
