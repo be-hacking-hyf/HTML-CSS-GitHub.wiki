@@ -56,6 +56,7 @@ __Games to learn CSS__
 
 
 __Learning Command Line__
+* [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
 * [Terminus: a super helpful game](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
 * [relative vs. absolute paths](https://www.youtube.com/watch?v=ephId3mYu9o)
 * [a good reference](https://github.com/HackYourFuture/CommandLine)
