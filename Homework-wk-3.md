@@ -6,7 +6,10 @@
         * You can submit this in the same Pull Request as your project
 2. Things to study:
     * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
-    * Continue practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
+    * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
+    * Put in a couple hours trying to replicate the branching pattern from [this repo](https://github.com/HackYourFutureBelgium/built-with-branches)
+        * Using GitKraken is fine, there's no need to rush into terminal!
+        * If you succeed, when you open your practice repo in GitKraken all of the commits and branches will be identical to this cloned repo
     * Begin practicing Command Line (you'll be expected to use it in JS 1!)
         * Complete through ```11 Man pages``` in the interactive [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
         * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to help you learn command line
