@@ -41,11 +41,16 @@ How does your HTML & CSS become a live web page?  In 3 steps!
 1. __Rendered Website__: This is what you see on your screen when you visit a web site
 
 Lets take another look at [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/) to see this in action:
-* These 3 examples are very helpful for understanding the web page life cycle: 
+* These 3 examples are very helpful for understanding the web page life cycle and that the DOM is not always a perfect copy of what you write in your HTML: 
     * [Basic without CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/without-css.html)
     * [Basic with CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/with-css.html)
     * [Tables](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/tables.html)
-* (Be sure to click on the "see it all side-by-side" button!)
+    * the HTML Bugs: [no ```<tr>```](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-no-tr.html), [unclosed tags](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-unclosed-tags.html), 
+    * (Be sure to click on the "see it all side-by-side" button!)
+* Editing the DOM from developer tools will change what is rendered on the screen but will not effect the source code HTML & CSS:
+    * [how to editing CSS from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_CSS)
+    * [how to editing HTML from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_HTML)
+    * some practice: [exercise 1](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-1.html), [exercise 2](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-2.html), [exercise 3](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-3.html), [exercise 4](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-4.html) 
 
 
 [TOP](#agenda)
