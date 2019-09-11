@@ -40,6 +40,10 @@ You should all have these softwares installed on your computers:
 
 > Does everyone have a GitHub account?
 
+__Why do you need GitHub?__
+
+
+__Some guided practice__
 Here are few practice workflows you can step through. Expect this all to take at least 45 (very well spent!) minutes:
 * Creating a New Repository & using GitHub Pages
     1. [create a new repository](https://help.github.com/en/articles/creating-a-new-repository) with a README.md
@@ -68,6 +72,10 @@ Here are few practice workflows you can step through. Expect this all to take at
 
 ## Incremental Development
 
+_Incremental Development_ is a strategy for writing applications.  In this strategy you start with the simplest code you can write that will do _something_ to move you towards your end goal.  Then in little clear steps, you build up your application so that each little step works and each little step is more like the final product.
+
+This strategy is sooooo important to learn because PROGRAMMING IS HARD.  All developers (even your coaches!) make mistakes all the time.  Software projects are difficult to understand, and mistakes are easy to make.  The best way to avoid this is by working in small, understandable steps and making sure that each step works before moving.
+
 The concept of Incremental Development is pretty simple, it will take some discipline to apply it in practice and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze.
 
 Let's take a look through the Example Project to see what incremental development looks like:
@@ -79,6 +87,8 @@ Let's take a look through the Example Project to see what incremental developmen
 ---
 
 ## Developer Tools
+
+__Why are developer tools your friend?__
 
 [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
 * We'll see this again in more depth next week
