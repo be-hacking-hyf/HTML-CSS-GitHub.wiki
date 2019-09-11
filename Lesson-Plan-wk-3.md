@@ -70,11 +70,19 @@ This is just a taster of what's to come. There's lots of opportunity to practice
 
 ## Command Line 101
 
-  for now, just an overview
-  in JS1 you'll be expected to use it for homework submission
-  and you'll _have_ to use it to test your js exercises
-  replicate this folder structure (in a code-along) using smith-unna: https://github.com/HackYourFutureBelgium/replicate-this-from-command-line
+__Why is command line important?__
 
+
+Next module you will be using command line for:
+* Navigating between folders and files
+* Installing the testing library for the module exercises
+* Running the tests for your JS module exercises 
+* Basic git work (slowly transitioning from GitKraken to command line)
+
+__Code Along__  
+
+This challenge is a little introduction to creating, navigating and editing files directly from command line, without any clicking!
+* Try to replicate [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) (including the file contents!) using [smith-unna's online command line / tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i).
 
 [TOP](#agenda)
 
