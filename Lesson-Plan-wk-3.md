@@ -3,12 +3,26 @@ project review
   discuss how to break traversy into user stories
 
 github practice
-  how does "incremental development" and "github" fit together?
-    branches!
-  collaboration
-  branching
-  study this: https://github.com/HackYourFutureBelgium/built-with-branches
-    add some helpful links at the bottom of the readme
+  pull request practice
+  collaboration practice
+
+
+Using Git Branches
+  how incremental development and git/hub come together
+  branching study: https://github.com/HackYourFutureBelgium/built-with-branches
+    - add some helpful links at the bottom of the readme
+ 
+    everyone look at the network tab together
+    everyone fork it and look at the network tab again
+ 
+    clone it with gitkraken
+    open it in vsc & your browser
+    check out a different branch in gitkraken
+    refresh your browser
+
+  this is just a taste for this module. in the next module you'll be expected to submit each week's project and your exercises on a different branch.
+
+      
 
 what is the terminal?
   for now, just an overview
