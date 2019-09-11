@@ -7,7 +7,7 @@
 2. Things to study:
     * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
     * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
-    * Put in a couple hours trying to replicate the branching pattern from [this repo](https://github.com/HackYourFutureBelgium/built-with-branches)
+    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
         * Using GitKraken is fine, there's no need to rush into terminal!
         * When you succeed, when you open your practice repo in GitKraken all of the commits and branches will be identical to this cloned repo
     * Begin practicing Command Line (you'll study this in depth next module, but a little prep never hurts!)
@@ -19,6 +19,6 @@
 
 ## Hand in Homework:
 
-When you've finished and Pull Requested'd the week 3 project let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
+When you've Pull Requested the week project 3 AND your module exercises, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
 
-You are now done with the second homework at Hack Your Future. You should be proud of yourself!<br><br> ![Proud](https://media.giphy.com/media/xSM46ernAUN3y/giphy.gif)
+You are now done with the first module at Hack Your Future. You should be proud of yourself!<br><br> ![Proud](https://media.giphy.com/media/xSM46ernAUN3y/giphy.gif)
