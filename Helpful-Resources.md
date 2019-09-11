@@ -4,11 +4,17 @@
 __Using Git & GitHub__
 * [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
 * [LearnGitBranching](https://learngitbranching.js.org/) & [video tutorial](https://www.youtube.com/watch?v=dG0ke9vILQM) (build a visual understanding of what happens inside git)
-* [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
-* [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
-* video series: [net ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR), [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4), [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
-* [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
-* [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (+1)
+* video tutorial series
+    * [git & github for poets](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+    * [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
+    * [net ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
+* single videos 
+    * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4)
+    * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
+    * [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (what happens inside git?)
+* articles    
+    * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
+    * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
 * [resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md)
 * The best resources for transitioning from GitKraken to the terminal
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
