@@ -14,8 +14,8 @@ The rest is up to you!  We'll answer your questions on HTML & CSS over slack and
 - [Welcome!](#welcome-to-hack-your-future)
 - [Software Check](#softare-check)
 - [GitHub Practice](#github-practice)
-- [Incremental Development](#incremental-development)
 - [Developer Tools](#developer-tools)
+- [Incremental Development](#incremental-development)
 - [Homework Launch](#Homework-launch)
 
 ---
@@ -71,6 +71,18 @@ Here are few practice workflows you can step through. Expect this all to take at
 
 ---
 
+## Developer Tools
+
+__Why are developer tools your friend?__
+
+[Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
+* We'll see this again in more depth next week
+* This week the goal is to learn how to open the inspector and find something on the screen in the DOM
+
+[TOP](#week-1-sunday-class)
+
+---
+
 ## Incremental Development
 
 _Incremental Development_ is a strategy for writing applications.  In this strategy you start with the simplest code you can write that will do _something_ to move you towards your end goal.  Then in little clear steps, you build up your application so that each little step works and each little step is more like the final product.
@@ -82,18 +94,6 @@ The concept of Incremental Development is pretty simple, it will take some disci
 Let's take a look through the Example Project to see what incremental development looks like:
 * [source code](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/example-project-feedback-form)
 * [live demo](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/example-project-feedback-form/)
-
-[TOP](#week-1-sunday-class)
-
----
-
-## Developer Tools
-
-__Why are developer tools your friend?__
-
-[Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
-* We'll see this again in more depth next week
-* This week the goal is to learn how to open the inspector and find something on the screen in the DOM
 
 [TOP](#week-1-sunday-class)
 
