@@ -66,10 +66,6 @@ So if your classnumber is 8 the slack channel will be called #class08
 
 ### Do you have a text editor installed?
 
-Any of the ones listed below is fine.
-- [Visual studio Code](https://code.visualstudio.com/) (recommended)
-- [Atom](https://atom.io/)
-- [Sublime (not free)](https://www.sublimetext.com/)
+- [Visual studio Code](https://code.visualstudio.com/)
 
-If you have no experience or preference when it comes to working with text editor just install Visual studio, you can always switch to another editor later on in the program.
 
