@@ -11,7 +11,7 @@
         * Using GitKraken is fine, there's no need to rush into terminal!
         * When you succeed, when you open your practice repo in GitKraken all of the commits and branches will be identical to this cloned repo
     * Begin practicing Command Line (you'll study this in depth next module, but a little prep never hurts!)
-        * Complete through ```11 Man pages``` in the interactive [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
+        * Complete through ```15 Moving files``` in the interactive [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
         * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to help you learn command line
 
 ---
