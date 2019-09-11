@@ -7,6 +7,8 @@ github practice
     branches!
   collaboration
   branching
+  study this: https://github.com/HackYourFutureBelgium/built-with-branches
+    add some helpful links at the bottom of the readme
 
 what is the terminal?
   for now, just an overview
