@@ -6,9 +6,9 @@ __Development Workflow__
   * With a Git Client (ie. GitKraken)
     * Continue practicing: cloning, pushing, pulling, committing
   * With a Text Editor (ie. Visual Studio)
-    * Text Editor Extensions
-    * Linting 
-    * LiveServer
+    * What are Text Editor Extensions and why are they helpful?
+    * Use Linting & Prettier to keep your code clean
+    * Use LiveServer to open your HTML projects in the browser
   * In the Browser
     * Study the 3 stages of an HTML/CSS web page with the dev tools
     * (_source code -> DOM -> rendered content_)
