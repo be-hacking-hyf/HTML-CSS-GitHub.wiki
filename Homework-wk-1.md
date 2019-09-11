@@ -7,7 +7,7 @@ Before you start check out this [video](http://www.learningscientists.org/videos
 ## Step 2: The Assignment
 
 1. Things to submit:
-    * Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your repo)
+    * Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your class repo)
     * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
     * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
 2. Things to study:
