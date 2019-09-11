@@ -90,12 +90,12 @@ This challenge is a little introduction to creating, navigating and editing file
 
 ## Homework Launch
 
+This week's project is to replicate [DuckDuckGo](https://duckduckgo.com/). Let's get a start by practicing three key skills:
+1. [Finding which colors a website uses](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Inspect_and_select_colors)
+1. [Which fonts a website uses](href="https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/)
+1. [Which images a website uses](https://www.lifewire.com/copy-image-web-address-url-1174175)
 
-  https://duckduckgo.com/
-  replicating websites with the inspector
-    https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Inspect_and_select_colors - the same colors
-    https://www.lifewire.com/copy-image-web-address-url-1174175 - the same images
-    href="https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/ - the same font
+With these skills under your belt, the rest of the project is just a lot of tinkering!
 
 
 [TOP](#agenda)
