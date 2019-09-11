@@ -1,39 +1,93 @@
-project review
-  answer questions from last week
-  discuss how to break traversy into user stories
+### Agenda
+* [Homework Review](#homework-review)
+* [GitHub Practice](#github-practice)
+* [Developing with Branches](#developing-with-branches)
+* [Command Line 101](#command-line-101)
+* [Homework Launch](#homework-launch)
 
-github practice
-  pull request practice
-  collaboration practice
+---
+
+## Homework Review
+
+Don't be shy, questions don't answer themselves!
+
+[TOP](#agenda)
+
+---
+
+## GitHub Practice
+
+* Do some [Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) 
+* And some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
+* Then try [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
+
+[TOP](#agenda)
+
+---
+
+## Developing with Branches
+
+Finally, it all comes together!
+
+> __Q__: What do _Incremental Development_ and _Git Branches_ have in common?  
+> __A__: They're both part of well-structured software development!
+
+__Split into groups of 2-3 and study [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)__
+
+Study it on GitHub:
+* How many branches do you see, what do you see when you open each one?
+* Does changing branches change what you see on GitHub Pages?
+* Take a look at the [Network view](https://github.com/HackYourFutureBelgium/built-with-branches/network), what are you looking at?
+* Now everyone fork this repository and refresh the Network view.  
+    * What's changed?  
+    * What is a fork?
+    * What is a branch?
+
+Clone it and study it on your computer with GitKraken:
+* Open the cloned folder in VSC
+* Open the ```index.html``` in your broswer
+* [Check out a different branch](https://support.gitkraken.com/working-with-repositories/branching-and-merging/) from GitKraken
+    * Has anything changed in VSC?
+    * What happens when you refresh your browser?
+* What happens in GitKraken if you make a commit from ```master``` branch?
+* What happens in GitKraken if you make a commit from ```aside-info``` branch?
+
+Practice fixing an issue with a new branch:
+* [Read this issue](https://github.com/HackYourFutureBelgium/built-with-branches/issues/1) from the ```built-with-branches``` repository
+* [Create & check out a new branch](https://support.gitkraken.com/working-with-repositories/branching-and-merging/) called ```adding-ids``` in GitKraken
+* Add meaningful id's to the different elements in the index.html file (using VSC)
+* Commit your changes with a helpful commit message
+* Push the ```adding-ids``` branch to your fork on GitHub
+* Merge ```adding-ids``` into ```master``` on your computer
+* Push ```master``` to GitHub
+
+This is just a taster of what's to come. There's lots of opportunity to practice this next module: you'll be expected to complete each week's project and the module exercises on separate branches!
 
 
-Using Git Branches
-  how incremental development and git/hub come together
-  branching study: https://github.com/HackYourFutureBelgium/built-with-branches
-    - add some helpful links at the bottom of the readme
- 
-    everyone look at the network tab together
-    everyone fork it and look at the network tab again
- 
-    clone it with gitkraken
-    open it in vsc & your browser
-    check out a different branch in gitkraken
-    refresh your browser
+[TOP](#agenda)
 
-  this is just a taste for this module. in the next module you'll be expected to submit each week's project and your exercises on a different branch.
+---
 
-      
+## Command Line 101
 
-what is the terminal?
   for now, just an overview
   in JS1 you'll be expected to use it for homework submission
   and you'll _have_ to use it to test your js exercises
   replicate this folder structure (in a code-along) using smith-unna: https://github.com/HackYourFutureBelgium/replicate-this-from-command-line
 
 
-start the homework together in class
+[TOP](#agenda)
+
+---
+
+## Homework Launch
+
+
   https://duckduckgo.com/
   replicating websites with the inspector
     https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Inspect_and_select_colors - the same colors
     https://www.lifewire.com/copy-image-web-address-url-1174175 - the same images
     href="https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/ - the same font
+
+
+[TOP](#agenda)
