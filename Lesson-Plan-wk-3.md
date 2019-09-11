@@ -3,8 +3,10 @@ project review
   discuss how to break traversy into user stories
 
 github practice
-  pr's 
+  how does "incremental development" and "github" fit together?
+    branches!
   collaboration
+  branching
 
 what is the terminal?
   for now, just an overview
