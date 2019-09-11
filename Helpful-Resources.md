@@ -4,15 +4,15 @@
 __Using Git & GitHub__
 * [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
 * [LearnGitBranching](https://learngitbranching.js.org/) & [video tutorial](https://www.youtube.com/watch?v=dG0ke9vILQM) (build a visual understanding of what happens inside git)
+* [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
+* [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
+* video series: [net ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR), [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4), [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
+* [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
+* [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (+1)
+* [resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md)
 * The best resources for transitioning from GitKraken to the terminal
     1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
     1. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
-* [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
-* video series: [net Ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR), [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4), [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
-* [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
-* [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (+1)
-* ([resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md))
-
 
 __Incremental Development__
 * [Agile Development by Cartoon](https://www.youtube.com/watch?v=Z9QbYZh1YXY&list=PLBUu5aGDLKnbeEx8U-5r436bw6p9wv1rS)
