@@ -124,6 +124,6 @@ Split into groups of 2-3 and study [this silly website](http://www.countonemilli
 
 ## Homework Launch
 
-Are there any questions about how to start on the homework assigned for this week?
+Are there any questions on how to start this week's project?
 
 [TOP](#agenda)
