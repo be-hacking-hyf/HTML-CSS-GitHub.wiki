@@ -1,5 +1,6 @@
 ### Agenda
 * [Homework Review](#homework-review)
+* [Software Check](#software-check)
 * [GitHub Practice](#github-practice)
 * [Life Cycle of a Webpage](#life-cycle-of-a-webpage)
 * [Splitting User Stories](#splitting-user-stories)
@@ -10,6 +11,18 @@
 ## Homework Review
 
 Don't be shy! If you had trouble with something, so did at least 5 of your classmates.
+
+[TOP](#agenda)
+
+---
+
+## Software Check
+
+__What is linting and why is it necessary?__
+
+Let's all install: 
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), it makes your code pretty every time you save.
+* [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), it automatically refreshes the browser whenever you change your project.
 
 [TOP](#agenda)
 
