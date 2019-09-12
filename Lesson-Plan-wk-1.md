@@ -52,7 +52,7 @@ Here are few practice workflows you can step through. Expect this all to take at
     1. [Create a new file](https://help.github.com/en/articles/creating-new-files) called "index.html" with some text in it 
     1. Check your GitHub Pages link again! (you might have to wait a minute to see the changes)
 * Forking a Repository:
-    1. fork [this repository](https://github.com/HackYourFutureBelgium/my-first-fork/settings) - (here's [a helpful link](https://help.github.com/en/articles/fork-a-repo))
+    1. fork [this repository](https://github.com/HackYourFutureBelgium/my-first-fork/) - (here's [a helpful link](https://help.github.com/en/articles/fork-a-repo))
     1. [Turn on GitHub Pages](https://stackoverflow.com/questions/41253371/how-do-i-turn-a-repository-into-a-github-page) from the "settings" tab of your fork
     1. Paste your fork's URL into the description of your repository
     1. Check out your fork's "network" tab like in the last step of [Pull Requesting](./Pull-Requesting)
@@ -102,12 +102,17 @@ Let's take a look through the Example Project to see what incremental developmen
 ## Homework Launch
 
 1. [PR your personal bio to the class repo](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios)
-2. [week 1 HTML & CSS project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
+1. [week 1 HTML & CSS project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
     1. Fork this repository
-    2. Clone it to your computer with GitKraken
-    3. Add a "README.md" to the "week-1-project" folder using Visual Studio Code
-    4. Commit the file with GitKraken
-    5. Push your changes to GitHub with GitKraken
+    1. Turn on GitHub pages & put the url in your repo description
+    1. Add a link to your fork in the class wiki
+1. Workflow prep
+    1. Clone this repo to your computer with GitKraken
+    1. Add a "README.md" to the "week-1-project" folder using Visual Studio Code
+    1. Commit the file with GitKraken
+    1. Push your changes to GitHub with GitKraken
+    1. Send a new pull request to the main repo at ```HackYourFutureBelgium```
+    1. Close your pull request
   
 
 
