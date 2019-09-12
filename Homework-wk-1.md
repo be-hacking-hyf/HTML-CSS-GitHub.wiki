@@ -1,22 +1,27 @@
+> Before you start check out this [video](http://www.learningscientists.org/videos/) and/or this [article](https://www.cultofpedagogy.com/learning-strategies/) about good learning practices.
 
-## Step 1: Read and watch
-#### Good learning practices
-![Watching television](https://media.giphy.com/media/Sb7WSbjHFNIL6/giphy.gif)<br>
-Before you start check out this [video](http://www.learningscientists.org/videos/) and/or this [article](https://www.cultofpedagogy.com/learning-strategies/) about good learning practices.
+## The Assignments
 
-## Step 2: The Assignment
+> :warning: Special Week 1 Assignment :warning:  
+> Send a pull request to your class repository containing your bio. (instructions are in the ```/bios``` folder of your class repo)
 
-1. Things to submit:
-    * Send a pull request with your markdown bio to your class' repository. (instructions are in the ```/bios``` folder of your class repo)
-    * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-1-project)
+1. __Weekly Project__:
+    * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/homework/week-1-project)
     * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
-2. Things to study:
-    * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
+1. __Module Exercises__:
+    * Recommended Progress: Complete up through [The Footer Landmark](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-screen-reader-navigation-easier-with-the-footer-landmark) 
+    * (we won't be checking this until week 3, but that no reason to put it off!)
+1. __Suggested Study__:
     * Start these steps of [LearnGitBranching](https://learngitbranching.js.org/): 
         * Main/Intro steps 1, 2 & 3
         * Remote/Push & Pull steps 1, 2, 3 & 4
-    * Complete up through [The Footer Landmark](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-screen-reader-navigation-easier-with-the-footer-landmark) in the ```module-exercises``` folder of your homework
+    * Watch [Git & GitHub for Poets, pt. 1](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV)
+    * Look through [the GitKraken documentation](https://support.gitkraken.com/start-here/interface/)
+    * Practice [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
 
+
+
+---
 
 ## Hand in Homework:
 
