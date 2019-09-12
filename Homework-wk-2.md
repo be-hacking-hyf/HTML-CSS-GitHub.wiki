@@ -1,13 +1,16 @@
-
-1. Things to submit:
-    * Complete [the week 2 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-2-project)
-    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
-2. Things to study:
-    * _We won't be checking these assignments, but you'll feel the pain later if you don't study this now!_
+1. __Weekly Project__:
+    * Complete [the week 2 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/homework/week-2-project)
+    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/blob/master/README.md#weekly-projects)
+1. __Module Exercises__:
+    * Recommended Progress: complete up through [Screen Reader Only](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-elements-only-visible-to-a-screen-reader-by-using-custom-css)
+1. __Suggested Study__:
     * Finish these steps of [LearnGitBranching](https://learngitbranching.js.org/): 
         * Main/Intro steps 1, 2, 3 & 4.
         * Remote/Push & Pull steps 1, 2, 3, 4, 5, 6 & 7.
-    * Complete up through [Screen Reader Only](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-elements-only-visible-to-a-screen-reader-by-using-custom-css) in the ```module-exercises``` folder of your homework
+    * Watch [Git & GitHub for Poets, pt. 2 (branching)](https://www.youtube.com/watch?v=oPpnCh7InLY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV&index=2) & [Git & GitHub for Poets, pt. 3 (forks & PR's)](https://www.youtube.com/watch?v=_NrSWLQsDL4) 
+    * Keep Looking through [the GitKraken documentation](https://support.gitkraken.com/start-here/interface/)
+    * Keep practice [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
+
 
 ---
 
