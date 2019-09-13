@@ -2,7 +2,7 @@
 1. __Wednesday Check-In__: 
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
-    * Complete [the week 3 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-3-project)
+    * Complete and submit your [week 3 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/week-3-project)
 1. __Module Exercises__:
     * Complete all of [Responsive Web Design](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility), and host all of your solutions live with GitHub Pages in your fork of this repository.
     * You can share the live link in your class' homework submission sheet, and include the code in your pull request
