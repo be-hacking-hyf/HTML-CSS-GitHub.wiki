@@ -9,7 +9,6 @@
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
     * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/homework/week-1-project)
-    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
 1. __Module Exercises__:
     * Recommended Progress: Complete up through [The Footer Landmark](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-screen-reader-navigation-easier-with-the-footer-landmark) 
     * (we won't be checking this until week 3, but that no reason to put it off!)
