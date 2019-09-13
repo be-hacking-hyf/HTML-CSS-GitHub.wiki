@@ -4,6 +4,7 @@
 __Using Git & GitHub__
 * [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
 * [LearnGitBranching](https://learngitbranching.js.org/) & [video tutorial](https://www.youtube.com/watch?v=dG0ke9vILQM) (build a visual understanding of what happens inside git)
+* [git-school](git-school.github.io/visualizing-git/) (a lot like learnGitBranching)
 * video tutorial series
     * [git & github for poets](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV) (:+1:)
     * [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
