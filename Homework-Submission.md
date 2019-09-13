@@ -1,3 +1,5 @@
+> Homework submissions are due by _Thursday Night_!
+
 To make your experience in class as similar as possible to working in a professional setting, you'll be turning in all of your homework on GitHub using [Pull Requests](https://help.github.com/en/articles/about-pull-requests) from week 1.
 
 For the first week or two you might find yourself having as much trouble turning in your homework as completing it, and that's not a problem!  Learning to push code to GitHub and contribute with Pull Requests is even even more important right now than HTML & CSS.  So every minute you spend figuring out how to submit your homework is a minute well spent.
@@ -5,7 +7,6 @@ For the first week or two you might find yourself having as much trouble turning
 ---
 
 ### Submission instructions
-
 
 1. fork this repository (if you haven't yet)
 1. clone it to your computer (if you haven't yet)
