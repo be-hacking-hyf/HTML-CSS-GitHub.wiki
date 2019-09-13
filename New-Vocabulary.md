@@ -1,1 +1,1 @@
-> A place to keep track of new vocabulary you encounter in this module.  Let's talk the talk!
+> A place to keep track of new words you encounter in this module.  Let's talk the talk!
