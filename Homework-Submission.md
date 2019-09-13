@@ -8,10 +8,8 @@ For the first week or two you might find yourself having as much trouble turning
 
 ### Submission instructions
 
-1. fork this repository (if you haven't yet)
-1. clone it to your computer (if you haven't yet)
-1. complete  project by the weekly deadline
-1. push your code to your fork on github
+1. complete the week's homework locally in VSC
+1. push your finishd code to your fork on github
 1. [send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
     * Call it ```Week n: yourName```, ie. ```Week 2: Laura```
     * Don't forget to tag your coach in your pull requests!
