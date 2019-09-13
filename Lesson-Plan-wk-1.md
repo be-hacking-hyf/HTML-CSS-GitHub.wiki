@@ -108,8 +108,8 @@ Let's take a look through the Example Project to see what incremental developmen
     1. Add a link to your fork in the class wiki
 1. Workflow prep
     1. Clone this repo to your computer with GitKraken
-    1. Add a "README.md" to the "week-1-project" folder using Visual Studio Code
-    1. Commit the file with GitKraken
+    1. Make a change in the ```README.md``` file
+    1. Commit the change with GitKraken
     1. Push your changes to GitHub with GitKraken
     1. Send a new pull request to the main repo at ```HackYourFutureBelgium```
     1. Close your pull request
