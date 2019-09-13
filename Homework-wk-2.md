@@ -1,6 +1,8 @@
+
+1. __Wednesday Check-In__: 
+    * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
     * Complete [the week 2 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/homework/week-2-project)
-    * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/blob/master/README.md#weekly-projects)
 1. __Module Exercises__:
     * Recommended Progress: complete up through [Screen Reader Only](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility/make-elements-only-visible-to-a-screen-reader-by-using-custom-css)
 1. __Suggested Study__:
