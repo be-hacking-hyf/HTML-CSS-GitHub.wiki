@@ -21,3 +21,4 @@ Week 3
 * [Homework](Homework-wk-3)
 
 [Helpful Resources](Helpful-Resources)   
+* [New Vocabulary](New-Vocabulary)
