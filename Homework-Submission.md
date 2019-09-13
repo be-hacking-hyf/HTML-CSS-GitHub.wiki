@@ -20,5 +20,5 @@ For the first week or two you might find yourself having as much trouble turning
     * You and your coach can discuss the feedback right in the issue
     * Your coach will close the issue when you've addressed their feedback
 1. you'll know you've finished the project when:
-    * All the issues in your repository are closed
+    * All of this week's issues in your repository are closed
     * Your coach has closed your PR in the main HYf repo. (without merging your work!)
