@@ -15,6 +15,7 @@ For the first week or two you might find yourself having as much trouble turning
 1. [send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
     * Call it ```Week n: yourName```, ie. ```Week 2: Laura```
     * Don't forget to tag your coach in your pull requests!
+1. Let us know that you've sent your pull request using the spreadsheet (linked to in your class repo)
 1. your coach will use GitHub Issues to give you feedback
     * You and your coach can discuss the feedback right in the issue
     * Your coach will close the issue when you've addressed their feedback
