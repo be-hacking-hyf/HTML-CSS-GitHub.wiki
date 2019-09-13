@@ -1,4 +1,5 @@
 [HTML, CSS & GitHub](Home)   
+* [Homework Submission](Homework-Submission)
 
 Week 1
 * [Learning Objectives](Learning-Objectives-wk-1)  
@@ -19,4 +20,3 @@ Week 3
 * [Homework](Homework-wk-3)
 
 [Helpful Resources](Helpful-Resources)   
-[Homework Submission](Homework-Submission)
