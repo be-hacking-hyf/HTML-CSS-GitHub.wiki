@@ -1,5 +1,5 @@
 [HTML, CSS & GitHub](Home)   
-* [Wednesday Check-ins](Wednesday-Check-ins)
+* [Wednesday Check-ins](Wednesday-Check-In)
 * [Homework Submission](Homework-Submission)
 
 Week 1
