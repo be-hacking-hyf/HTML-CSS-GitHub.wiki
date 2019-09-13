@@ -16,6 +16,7 @@ For the first week or two you might find yourself having as much trouble turning
 1. Let us know that you've sent your pull request using the spreadsheet 
     * You'll find this linked in your class repo
 1. your coach will use GitHub Issues to give you feedback
+    * If there is anything to improve in your homework the coach will notify you with an issue.
     * You and your coach can discuss the feedback right in the issue
     * Your coach will close the issue when you've addressed their feedback
 1. you'll know you've finished the project when:
