@@ -19,3 +19,4 @@ Week 3
 * [Homework](Homework-wk-3)
 
 [Helpful Resources](Helpful-Resources)   
+* [Homework Submission](Homework-Submission)
