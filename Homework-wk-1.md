@@ -5,6 +5,8 @@
 > :warning: Special Week 1 Assignment :warning:  
 > Send a pull request to your class repository containing your bio. (instructions are in the ```/bios``` folder of your class repo)
 
+1. __Wednesday Check-In__: 
+    * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
     * Complete [the week 1 project](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/homework/week-1-project)
     * instructions for handing the project [are right here](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/#weekly-projects)
