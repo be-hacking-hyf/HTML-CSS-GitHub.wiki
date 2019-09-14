@@ -44,8 +44,8 @@ You should all have these softwares installed on your computers:
 __Why do you need GitHub?__
 
 
-__Some guided practice__
-Here are few practice workflows you can step through. Expect this all to take at least 45 (very well spent!) minutes:
+__Some guided practice__  
+Here are few practice workflows to step through. Expect this all to take at least 45 (very well spent!) minutes:
 * Creating a New Repository & using GitHub Pages
     1. [create a new repository](https://help.github.com/en/articles/creating-a-new-repository) with a README.md
     1. [turn on github pages](https://help.github.com/en/articles/creating-a-new-repository) 
