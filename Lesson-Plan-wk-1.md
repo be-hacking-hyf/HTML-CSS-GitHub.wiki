@@ -31,6 +31,7 @@ You should all have these softwares installed on your computers:
 * [Visual Studio Code](https://code.visualstudio.com/)
 * [FireFox](https://www.mozilla.org/en-US/firefox/new/)
 * [GitKraken](https://www.gitkraken.com/)
+    * [set up SSH](https://support.gitkraken.com/integrations/authentication/)
 
 [TOP](#week-1-sunday-class)
 
