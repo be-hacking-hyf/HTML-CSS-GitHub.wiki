@@ -88,11 +88,11 @@ __Why are developer tools your friend?__
 
 _Incremental Development_ is a strategy for writing applications.  In this strategy you start with the simplest code you can write that will do _something_ to move you towards your end goal.  Then in little clear steps, you build up your application so that each little step works and each little step is more like the final product.
 
-This strategy is sooooo important to learn because PROGRAMMING IS HARD.  All developers (even your coaches!) make mistakes all the time.  Software projects are difficult to understand, and mistakes are easy to make.  The best way to avoid this is by working in small, understandable steps and making sure that each step works before moving.
+This strategy is sooooo important to learn because PROGRAMMING IS HARD.  All developers (even your coaches!) make mistakes all the time.  Software projects are difficult to understand, and mistakes are easy to make.  The best way to avoid this is by working in small, understandable steps and making sure that each step works before moving on.
 
-The concept of Incremental Development is pretty simple, it will take some discipline to apply it in practice and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze.
+The concept of Incremental Development is not so difficult when you're given the steps to complete in order, but it will take discipline to do it correclty and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze!
 
-Let's take a look through the Example Project to see what incremental development looks like:
+Let's take a look through the Example Project to see incremental development in action:
 * [source code](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/example-project-feedback-form)
 * [live demo](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/example-project-feedback-form/)
 
