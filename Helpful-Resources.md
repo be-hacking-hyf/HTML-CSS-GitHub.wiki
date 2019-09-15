@@ -1,5 +1,9 @@
 
-
+__Learning to Program__
+* [HYF Precourse](https://github.com/HackYourFutureBelgium/precourse)
+* [Student Handbook](https://github.com/HackYourFutureBelgium/student-handbook)
+* [Effective Learning](https://github.com/elewa-academy/effective-learning)
+* [Self-Assessment](https://github.com/elewa-academy/self-assessment)
 
 __Using Git & GitHub__
 * [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
