@@ -10,6 +10,7 @@ __Using Git & GitHub__
     * [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
     * [net ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
 * single videos 
+    * [What is GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&feature=share)
     * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4)
     * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
     * [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (what really happens inside git?)
