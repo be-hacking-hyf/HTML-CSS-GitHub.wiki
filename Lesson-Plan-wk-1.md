@@ -93,8 +93,8 @@ This strategy is sooooo important to learn because PROGRAMMING IS HARD.  All dev
 The concept of Incremental Development is not so difficult when you're given the steps to complete in order, but it will take discipline to do it correclty and a lot of practice to plan the steps on your own. However, every hour you spend practicing this now will save you hours of debugging later on and make collaboration a breeze!
 
 Let's take a look through the Example Project to see incremental development in action:
-* [source code](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/example-project-feedback-form)
-* [live demo](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/example-project-feedback-form/)
+* [source code](https://github.com/be-hacking-hyf/HTML-CSS-GitHub/tree/master/study-code/example-project-feedback-form)
+* [live demo](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/study-code/example-project-feedback-form/)
 
 [TOP](#week-1-sunday-class)
 
