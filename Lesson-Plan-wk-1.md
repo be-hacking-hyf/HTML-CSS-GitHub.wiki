@@ -48,7 +48,7 @@ __Some guided practice__
 Here are few practice workflows to step through. Expect this all to take at least 45 (very well spent!) minutes:
 * Creating a New Repository & using GitHub Pages
     1. [create a new repository](https://help.github.com/en/articles/creating-a-new-repository) with a README.md
-    1. [turn on github pages](https://help.github.com/en/articles/creating-a-new-repository) 
+    1. [turn on github pages](https://stackoverflow.com/questions/41253371/how-do-i-turn-a-repository-into-a-github-page) 
     1. Put your github pages url [in your repo's description](https://stackoverflow.com/questions/7757751/how-do-you-change-a-repository-description-on-github) and see the live site! (you might need to wait a minute for this to go live)
     1. [Create a new file](https://help.github.com/en/articles/creating-new-files) called "index.html" with some text in it 
     1. Check your GitHub Pages link again! (you might have to wait a minute to see the changes)
