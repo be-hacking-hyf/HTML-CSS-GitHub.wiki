@@ -8,7 +8,7 @@ We'll make sure you have all the correct software installed, that you know how t
 
 The rest is up to you!  We'll answer your questions on HTML & CSS over slack and will review the Week 1 project at the beginning of Week 1 Sunday, but this course is mostly self-study and we've recommended some top-knotch tutorials in the "Helpful Links" section of this wiki.  So have it!
 
-
+> [slide show is here](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/slides/week-1.html)
 
 ### Agenda:
 - [Welcome!](#welcome-to-hack-your-future)
