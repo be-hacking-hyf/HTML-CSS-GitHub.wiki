@@ -1,3 +1,5 @@
+> [slide show is here](https://be-hacking-hyf.github.io/HTML-CSS-GitHub/slides/week-2.html)
+
 ### Agenda
 * [Homework Review](#homework-review)
 * [Software Check](#software-check)
