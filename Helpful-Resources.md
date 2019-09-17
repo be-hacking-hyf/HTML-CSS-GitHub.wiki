@@ -7,6 +7,7 @@ __Learning to Program__
 
 __Using Git & GitHub__
 * [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
+    * [Ibrahim rocks it!](https://youtu.be/oQn3eSc7u_Y)
 * [LearnGitBranching](https://learngitbranching.js.org/) & [video tutorial](https://www.youtube.com/watch?v=dG0ke9vILQM) (build a visual understanding of what happens inside git)
 * [git-school](git-school.github.io/visualizing-git/) (a lot like learnGitBranching)
 * video tutorial series
