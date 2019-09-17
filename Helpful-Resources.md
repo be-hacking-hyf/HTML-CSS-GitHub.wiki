@@ -1,3 +1,4 @@
+> GitHub Wikis: [adding or editing pages](https://help.github.com/en/articles/adding-or-editing-wiki-pages), [editing wiki content](https://help.github.com/en/articles/editing-wiki-content)
 
 __Learning to Program__
 * [HYF Precourse](https://github.com/HackYourFutureBelgium/precourse)
