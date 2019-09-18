@@ -1,4 +1,4 @@
-> Homework submissions are due by _Thursday Night_!
+> Homework submissions are due by _Friday Night_!
 
 To make your experience in class as similar as possible to working in a professional setting, you'll be turning in all of your homework on GitHub using [Pull Requests](https://help.github.com/en/articles/about-pull-requests) from week 1.
 
