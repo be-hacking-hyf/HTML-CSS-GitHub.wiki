@@ -3,7 +3,7 @@
 ## The Assignments
 
 > :warning: Special Week 1 Assignment :warning:  
-> Send a pull request to your class repository containing your bio. (instructions are in the ```/bios``` folder of your class repo)
+> Send a pull request to your class repository containing your bio. (instructions are [in the ```/bios``` folder of your class repo](https://github.com/HackYourFutureBelgium/class-6/tree/master/student-bios))
 
 1. __Wednesday Check-In__: 
     * Don't forget to share your progress in your class wiki!
