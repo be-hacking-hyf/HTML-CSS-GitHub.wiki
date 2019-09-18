@@ -1,6 +1,9 @@
 [HTML, CSS & GitHub](Home)   
+
+How To HYF
 * [Wednesday Check-ins](Wednesday-Check-In)
 * [Homework Submission](Homework-Submission)
+* [Navigating this Repo](Navigating-this-repo)
 
 Week 1
 * [Learning Objectives](Learning-Objectives-wk-1)  
