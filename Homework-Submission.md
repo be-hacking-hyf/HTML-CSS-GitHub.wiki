@@ -8,6 +8,7 @@ For the first week or two you might find yourself having as much trouble turning
 
 ### Submission instructions
 
+1. fork this repository, you will complete your projects directly in your fork
 1. complete the week's homework locally in VSC
 1. push your finishd code to your fork on github
 1. [send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
