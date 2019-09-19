@@ -3,6 +3,7 @@
 ### Agenda
 * [Homework Review](#homework-review)
 * [Software Check](#software-check)
+* [Organizing Your Code](#organizing-your-code)
 * [GitHub Practice](#github-practice)
 * [Life Cycle of a Webpage](#life-cycle-of-a-webpage)
 * [Splitting User Stories](#splitting-user-stories)
@@ -25,6 +26,29 @@ __What is linting and why is it necessary?__
 Let's all install: 
 * [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), it makes your code pretty every time you save.
 * [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), it automatically refreshes the browser whenever you change your project.
+
+[TOP](#agenda)
+
+---
+
+## Organizing Your Code
+
+Before moving on to any more code, let's take a few minutes to organize all the folders of code on your computers.  A very practical and boring (but super important!) skill you'll need to succeed in this class is organizing and managing many many folders of code.  To help you get started we'll take you through a few steps to organize what you worked on over the last week, but it's up to you to keep it organized after today!
+1. Go to the ```/Documents``` folder of your computer
+1. Create a new folder called ```/hacking-my-future```
+1. In that new folder create _another_ folder called ```/module-1```
+1. Move everything you've worked on so far into that folder
+1. You're done ... for now!  Every time you clone another repository or create a new folder, be sure to put it where it belongs
+
+If you've done this correctly your folder should look something like this like this:
+```
+/Documents
+|- /hacking-my
+|  |- /module-1
+.     |- /HTML-CSS-GitHub
+.     |- /my-first-repo
+.     .
+```
 
 [TOP](#agenda)
 
