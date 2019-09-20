@@ -11,7 +11,7 @@ For the first week or two you might find yourself having as much trouble turning
 1. Fork this repository, you will complete your projects directly in your fork
 1. Complete the week's homework locally in VSC
 1. Push your finishd code to your fork on github
-1. [send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
+1. [Send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
     * Call it ```Week n: yourName```, ie. ```Week 2: Laura```
     * Don't forget to tag your coach in your pull requests!
 1. Let us know that you've sent your pull request using the spreadsheet 
