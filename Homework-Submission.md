@@ -8,18 +8,18 @@ For the first week or two you might find yourself having as much trouble turning
 
 ### Submission instructions
 
-1. fork this repository, you will complete your projects directly in your fork
-1. complete the week's homework locally in VSC
-1. push your finishd code to your fork on github
+1. Fork this repository, you will complete your projects directly in your fork
+1. Complete the week's homework locally in VSC
+1. Push your finishd code to your fork on github
 1. [send a pull request](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) to the main HYFB repository
     * Call it ```Week n: yourName```, ie. ```Week 2: Laura```
     * Don't forget to tag your coach in your pull requests!
 1. Let us know that you've sent your pull request using the spreadsheet 
     * You'll find this linked in your class repo
-1. your coach will use GitHub Issues to give you feedback
+1. Your coach will use GitHub Issues to give you feedback
     * If there is anything to improve in your homework the coach will notify you with an issue.
     * You and your coach can discuss the feedback right in the issue
     * Your coach will close the issue when you've addressed their feedback
-1. you'll know you've finished the project when:
+1. You'll know you've finished the project when:
     * All of this week's issues in your repository are closed
     * Your coach has closed your PR in the main HYf repo. (without merging your work!)
