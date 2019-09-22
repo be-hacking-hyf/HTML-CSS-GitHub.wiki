@@ -111,7 +111,7 @@ Here are some possible answers to these questions based on the Tomato Timer (but
 
 ---
 
-1. [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
+## [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
 
 Split into groups of 2-3 and build a simple website with these pieces:
 * A main body with dummy content
