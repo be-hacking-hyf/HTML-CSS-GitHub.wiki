@@ -134,7 +134,15 @@ Here are some possible answers to these questions based on the Tomato Timer (but
 
 __Your Turn!__
 
-Split into groups of 2-3 and study [this silly website](http://www.countonemillion.com/).  Choose 4 UI components (a button, an input, some text, ...) and answer the four questions as demonstrated above. Be prepared to present for the rest of class!
+Split into groups of 2-3 and build a simple website with these pieces:
+* A main body with dummy content
+* A footer with the all names of the teammates
+* A header with the title
+* An aside with the menu
+
+You'll build this project collaboratively using [Pull Requests](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting)!  This means that each member of your team will build one of the bullet points above and send a PR to the repository owner to accept their code.  
+
+As you split up the work and watch your site come together, practice asking and answering these questions as a team:
 1. __What are the different components on the user interface?__
 1. __What interaction does each component enable a user to have with your website?__
 1. __How do these stories depend on each other?__
