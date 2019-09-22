@@ -119,7 +119,7 @@ Split into groups of 2-3 and build a simple website with these pieces:
 * A header with the title
 * An aside with the menu
 
-You'll build this project collaboratively using [Pull Requests](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting)!  This means that each member of your team will build one of the bullet points above and send a PR to the repository owner to accept their code.  
+You'll build this project collaboratively using [Pull Requests](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)!  This means that each member of your team will build one of the bullet points above and send a PR to the repository owner to accept their code.  
 
 As you split up the work and watch your site come together, practice asking and answering these questions as a team:
 1. __What are the different components on the user interface?__
