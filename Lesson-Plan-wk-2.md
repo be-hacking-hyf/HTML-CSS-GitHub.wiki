@@ -107,6 +107,11 @@ Here are some possible answers to these questions based on the Tomato Timer (but
     1. A user can stop the count-down without resetting the time
     1. A user can stop the count-down and set it back to 25:00
 
+
+
+> [Here's another worked example to study for inspiration](https://github.com/elewa-student/User-Centered-Development)
+
+
 [TOP](#agenda)
 
 ---
@@ -126,10 +131,6 @@ As you split up the work and watch your site come together, practice asking and 
 1. __What interaction does each component enable a user to have with your website?__
 1. __How do these stories depend on each other?__
 1. __What is a logical order for building these stories?__
-
-
-
-> [Here's another worked example to study for inspiration](https://github.com/elewa-student/User-Centered-Development)
 
 [TOP](#agenda)
 
