@@ -19,18 +19,6 @@ Don't be shy! If you had trouble with something, so did at least 5 of your class
 
 ---
 
-## Software Check
-
-__What is linting and why is it necessary?__
-
-Let's all install: 
-* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), it makes your code pretty every time you save.
-* [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), it automatically refreshes the browser whenever you change your project.
-
-[TOP](#agenda)
-
----
-
 ## Organizing Your Code
 
 Before moving on to any more code, let's take a few minutes to organize all the folders of code on your computers.  A very practical and boring (but super important!) skill you'll need to succeed in this class is organizing and managing many many folders of code.  To help you get started we'll take you through a few steps to organize what you worked on over the last week, but it's up to you to keep it organized after today!
@@ -151,6 +139,19 @@ As you split up the work and watch your site come together, practice asking and 
 
 
 > [Here's another worked example to study for inspiration](https://github.com/elewa-student/User-Centered-Development)
+
+[TOP](#agenda)
+
+---
+
+
+## Software Check
+
+__What is linting and why is it necessary?__
+
+Let's all install: 
+* [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), it makes your code pretty every time you save.
+* [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer), it automatically refreshes the browser whenever you change your project.
 
 [TOP](#agenda)
 
