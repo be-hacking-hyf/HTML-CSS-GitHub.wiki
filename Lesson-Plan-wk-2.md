@@ -2,11 +2,11 @@
 
 ### Agenda
 * [Homework Review](#homework-review)
-* [Software Check](#software-check)
 * [Organizing Your Code](#organizing-your-code)
-* [GitHub Practice](#github-practice)
 * [Life Cycle of a Webpage](#life-cycle-of-a-webpage)
 * [Splitting User Stories](#splitting-user-stories)
+* [Basic Collaboration](#basic-collaboration)
+* [Software Check](#software-check)
 * [Homework Launch](#homework-launch)
 
 ---
@@ -37,23 +37,6 @@ If you've done this correctly your folder should look something like this like t
 .     |- /my-first-repo
 .     .
 ```
-
-[TOP](#agenda)
-
----
-
-## GitHub Practice
-
-* Do some [Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting) 
-* Practice [Pushing and Pulling with GitKraken](https://support.gitkraken.com/working-with-repositories/pushing-and-pulling/)
-    1. Create a new repository with a README
-    1. Clone the repository with GitKraken
-    1. Open the new folder in Visual Studio Code
-    1. Add a new file called ```index.html```
-    1. Commit your changes with GitKraken
-    1. Push your changes with GitKraken
-    1. Turn on GitHub Pages to host he new file!
-* Try some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
 
 [TOP](#agenda)
 
@@ -120,7 +103,11 @@ Here are some possible answers to these questions based on the Tomato Timer (but
     1. A user can stop the count-down without resetting the time
     1. A user can stop the count-down and set it back to 25:00
 
-__Your Turn!__
+[TOP](#agenda)
+
+---
+
+1. [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
 
 Split into groups of 2-3 and build a simple website with these pieces:
 * A main body with dummy content
