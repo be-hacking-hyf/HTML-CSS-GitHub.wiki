@@ -57,6 +57,10 @@ Lets take another look at [Inspecting the DOM](http://hackyourfuture.be/inspecti
     * [Tables](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/tables.html)
     * the HTML Bugs: [no ```<tr>```](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-no-tr.html), [unclosed tags](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-unclosed-tags.html), 
     * (Be sure to click on the "see it all side-by-side" button!)
+* Different ways of including CSS
+    * [inline css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/inline-css.html)
+    * [internal css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/internal-css.html)
+    * [external css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/external-css.html)
 * Editing the DOM from developer tools will change what is rendered on the screen but will not effect the source code HTML & CSS (ie. changes will disappear when you refresh the browser):
     * [how to editing CSS from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_CSS)
     * [how to editing HTML from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_HTML)
