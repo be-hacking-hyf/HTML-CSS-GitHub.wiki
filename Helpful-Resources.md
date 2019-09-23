@@ -82,6 +82,21 @@ __Games to learn CSS__
 
 
 __Learning Command Line__
+
+_Why is command line important?_
+
+
+Next module you will begin using command line for:
+* Navigating between folders and files
+* Installing the testing library for the module exercises
+* Running the tests for your JS module exercises 
+* Basic git work (slowly transitioning from GitKraken to command line)
+
+_A little Exercise_  
+This challenge is a little introduction to creating, navigating and editing files directly from command line, without any clicking!
+* Try to replicate [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) (including the file contents!) using [smith-unna's online command line / tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i).
+
+_Resources_
 * [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
 *  nice video intros: [Jesse Showalter](https://www.youtube.com/watch?v=5XgBd6rjuDQ), [Joe Collins](https://www.youtube.com/watch?v=oxuRxtrO2Ag), [Briana](https://www.youtube.com/watch?v=BFMyUgF6I8Y)
 * [Terminus: a game](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
