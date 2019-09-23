@@ -4,7 +4,7 @@
 * [Homework Review](#homework-review)
 * [GitHub Practice](#github-practice)
 * [Developing with Branches](#developing-with-branches)
-* [Command Line 101](#command-line-101)
+* [Life-Cycle of a Web Page](#life-cycle-of-a-web-page)
 * [Homework Launch](#homework-launch)
 
 ---
@@ -70,21 +70,30 @@ This is just a taster of what's to come. There's lots of opportunity to practice
 
 ---
 
-## Command Line 101
 
-__Why is command line important?__
+## Life Cycle of a Web Page
 
+How does your HTML & CSS become a live web page?  In 3 steps!
+1. __Source Code__: this is what you write in your code editor
+1. __The DOM__: This is what you inspect with the DevTools
+1. __Rendered Website__: This is what you see on your screen when you visit a web site
 
-Next module you will be using command line for:
-* Navigating between folders and files
-* Installing the testing library for the module exercises
-* Running the tests for your JS module exercises 
-* Basic git work (slowly transitioning from GitKraken to command line)
+Lets take another look at [Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/) to see this in action:
+* These 3 examples are very helpful for understanding the web page life cycle and that the DOM is not always a perfect copy of what you write in your HTML: 
+    * [Basic without CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/without-css.html)
+    * [Basic with CSS](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/with-css.html)
+    * [Tables](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/tables.html)
+    * the HTML Bugs: [no ```<tr>```](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-no-tr.html), [unclosed tags](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/html-bugs-unclosed-tags.html), 
+    * (Be sure to click on the "see it all side-by-side" button!)
+* Different ways of including CSS
+    * [inline css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/inline-css.html)
+    * [internal css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/internal-css.html)
+    * [external css](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/external-css.html)
+* Editing the DOM from developer tools will change what is rendered on the screen but will not effect the source code HTML & CSS (ie. changes will disappear when you refresh the browser):
+    * [how to editing CSS from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_CSS)
+    * [how to editing HTML from the dev tools](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Examine_and_edit_HTML)
+    * some practice: [exercise 1](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-1.html), [exercise 2](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-2.html), [exercise 3](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-3.html), [exercise 4](https://hackyourfuture.be/inspecting-the-dom/examples-to-study/css-bugs-4.html) 
 
-__Code Along__  
-
-This challenge is a little introduction to creating, navigating and editing files directly from command line, without any clicking!
-* Try to replicate [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) (including the file contents!) using [smith-unna's online command line / tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i).
 
 [TOP](#agenda)
 
@@ -94,7 +103,7 @@ This challenge is a little introduction to creating, navigating and editing file
 
 This week's project is to replicate [DuckDuckGo](https://duckduckgo.com/). Let's get a start by practicing three key skills:
 1. [Finding which colors a website uses](https://developer.mozilla.org/en-US/docs/Tools/Page_Inspector/How_to/Inspect_and_select_colors)
-1. [Which fonts a website uses](href="https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/)
+1. [Which fonts a website uses](https://wpshout.com/quick-guides/how-to-see-what-fonts-a-website-is-using/)
 1. [Which images a website uses](https://www.lifewire.com/copy-image-web-address-url-1174175)
 
 With these skills under your belt, the rest of the project is just a lot of tinkering!
