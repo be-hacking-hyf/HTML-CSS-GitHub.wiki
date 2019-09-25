@@ -15,9 +15,9 @@
     * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
         * Using GitKraken is fine, there's no need to rush into terminal!
         * Next module you'll be required to turn in your homework on separate branches, just like you see in this repo
-    * Begin practicing Command Line (you'll study this in depth next module, but a little prep never hurts!)
+    * Begin practicing Command Line (you'll study this in depth later on, but a little prep never hurts!)
         * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
-    * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
+        * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
 
 
 ---
