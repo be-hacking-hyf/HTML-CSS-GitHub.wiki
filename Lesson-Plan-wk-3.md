@@ -12,6 +12,8 @@
 
 Don't be shy, questions don't answer themselves!
 
+> [relative vs. absolute paths](https://www.youtube.com/watch?v=ephId3mYu9o)
+
 [TOP](#agenda)
 
 ---
