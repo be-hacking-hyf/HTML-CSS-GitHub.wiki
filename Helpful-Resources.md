@@ -1,190 +1,105 @@
 > GitHub Wikis: [adding or editing pages](https://help.github.com/en/articles/adding-or-editing-wiki-pages), [editing wiki content](https://help.github.com/en/articles/editing-wiki-content)
 
-## Learning to Program
+__Learning to Program__
 * [HYF Precourse](https://github.com/HackYourFutureBelgium/precourse)
 * [Student Handbook](https://github.com/HackYourFutureBelgium/student-handbook)
 * [Effective Learning](https://github.com/elewa-academy/effective-learning)
 * [Self-Assessment](https://github.com/elewa-academy/self-assessment)
-* [js notional machine](https://github.com/janke-learning/js-notional-machine)
 
+__Using Git & GitHub__
+* [GitKraken](https://www.gitkraken.com/) (a powerful user interface for git)
+    * [Ibrahim rocks it!](https://youtu.be/oQn3eSc7u_Y)
+* [LearnGitBranching](https://learngitbranching.js.org/) & [video tutorial](https://www.youtube.com/watch?v=dG0ke9vILQM) (build a visual understanding of what happens inside git)
+* [git-school](git-school.github.io/visualizing-git/) (a lot like learnGitBranching)
+* video tutorial series
+    * [git & github for poets](https://www.youtube.com/watch?v=BCQHnlnPusY&list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV) (:+1:)
+    * [david mahler explains](https://www.youtube.com/watch?v=uR6G2v_WsRA)
+    * [net ninja](https://www.youtube.com/watch?v=3RjQznt-8kE&list=PL4cUxeGkcC9goXbgTDQ0n_4TBzOO0ocPR)
+* single videos 
+    * [What is GitHub](https://www.youtube.com/watch?v=w3jLJU7DT5E&feature=share)
+    * [FCC](https://www.youtube.com/watch?v=x0EYpi38Yp4)
+    * [eureka](https://www.youtube.com/watch?v=xuB1Id2Wxak)
+    * [Git for ages 4 and up](https://www.youtube.com/watch?v=3m7BgIvC-uQ) (what really happens inside git?)
+* articles    
+    * [what is version control?](https://www.atlassian.com/git/tutorials/what-is-version-control)
+    * [collaborative workflows explained](https://www.atlassian.com/git/tutorials/comparing-workflows)
+    * [resolving conflicts with GitKraken](https://blog.axosoft.com/learn-git-merge-conflict/)
+* [resources from the precourse](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md)
+* The best resources for transitioning from GitKraken to the terminal
+    1. [git-it](https://github.com/jlord/git-it-electron/) (a downloadable tutorial on how to use git & github)
+    1. [ungit](https://github.com/FredrikNoren/ungit) (a clear user interface for using git from the terminal)
 
-## Git & GitHub
+__Incremental Development__
+* [Agile Development by Cartoon](https://www.youtube.com/watch?v=Z9QbYZh1YXY&list=PLBUu5aGDLKnbeEx8U-5r436bw6p9wv1rS)
+* [Splitting User Stories](https://www.youtube.com/watch?v=EDT0HMtDwYI)
+* [user story based portfolio example](https://github.com/elewa-student/User-Centered-Development)
 
-[many great resources here](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Helpful-Resources)
+__HTML & CSS__
 
----
----
+Are you still starting your projects with a blank page? [Don't do that!](https://www.sitepoint.com/a-basic-html5-template/)
 
-## _JavaScript_:
-
-Below are some recommended resources for learning JavaScript.  Take a look at each one and see what works best for you.  If you find another one you like better, put it up!
-
----
-
-### What is JS?
-* ["Intro" from __JavaScript.info__](https://javascript.info/intro)
-* ["What is JS" from __MDN__](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
-
-
-### Great online Tutorials:
-* [__Philip Guo video series__](https://www.youtube.com/watch?v=VZfNZGekVms&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u) - _highly_ recommended
-* [FreeCodeCamp](https://www.freecodecamp.org) & [video series](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27)
-* [JavaScript for Cats](http://jsforcats.com) - Fun website with good examples to study.
-* Headfirst JavaScript: [PDF](http://wickedlysmart.com/wp-content/uploads/2014/03/Head_First_JavaScript_Programming_SampleChapter.pdf), [GitHub](https://github.com/bethrobson/Head-First-JavaScript-Programming) - very thorough and well-guided introduction.
-
-
-### General JS References
-* [MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) - your go-to for everything JS
-* [Javascript.info](https://javascript.info) - the best place to go if you still have questions after MDN
-* [Beau Teaches JS](https://www.youtube.com/watch?v=le-URjBhevE&list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5) - youtube series
-
-
-### JS study tools
-* [devtools](https://developer.mozilla.org/en-US/docs/Tools)
-* [JS Tutor](http://www.pythontutor.com/live.html#mode=edit)
-* [parsonizer](https://janke-learning.org/parsonizer/)
-
-### writing stylish code:
-* [air bnb style guide](https://github.com/airbnb/javascript)
-* Linting: [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), [setting them up](https://www.youtube.com/watch?v=YIvjKId9m2c)
-* [naming conventions](https://github.com/HackYourFuture/fundamentals/blob/master/fundamentals/naming_conventions.md)
-* [code formatting](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/code_formatting.md)
-* [special characters](https://github.com/HackYourFuture/fundamentals/blob/master/fundamentals/names_of_special_characters.md)
-
-
-
----
-
-
-### starting out
-* [Hello World](https://javascript.info/hello-world) (js.info)
-* [code structure](https://javascript.info/structure) (js.info)
-
-### variables
-* [javascript.info](https://javascript.info/variables)
-* [variables & hoisting](https://github.com/janke-learning/variables-and-hoisting)
-
-### functions:
-* [functions](https://www.youtube.com/watch?v=bJUmxDsaduY&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u&index=6) (Guo video)
-* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions)
-* [javascript.info](https://javascript.info/function-basics)
-
-
-
-### types & values
-* [variables & primitive types](https://www.youtube.com/watch?v=pHt_tKYUgbo&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u&index=2) (Guo video)
-* [values](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/values.md)
-* [operators](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/operators.md) & [values](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/values.md)
-* javascript.info
-    * [types](https://javascript.info/types)
-    * [type conversions](https://javascript.info/type-conversions)
-    * [operators](https://javascript.info/operators)
-    * [comparison](https://javascript.info/comparison)
-    * [conditionals & ternaries](https://javascript.info/ifelse)
-    * [logical operators](https://javascript.info/logical-operators)
-    * [strings in depth](https://javascript.info/string)
-
-
-### truthiness & booleaning
-* [truthiness](https://github.com/janke-learning/truthiness)
-* [boolean operators](https://github.com/janke-learning/truthiness/blob/master/operators-of-truthiness.md)
-* [truthiness statements](https://github.com/janke-learning/truthiness/blob/master/statements-of-truthiness.md)
+Some great resources for practicing and mastering the basics:
+* great references
+    * [Mozilla Developer Network](https://developer.mozilla.org/en-US/)
+    * the FCC guide: [HTML](https://guide.freecodecamp.org/html), [Accessiblity](https://guide.freecodecamp.org/accessibility)
+    * [Semantic vs. Formatting Tags (video)](https://www.youtube.com/watch?v=rKcAjg9wC5I)
+    * [CSS reference](http://cssreference.io/)
+    * [MDN - Introduction to CSS layout](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Introduction)
+    * [CSS-tricks - CSS Properties](https://css-tricks.com/almanac/properties/)
+    * [MDN - CSS box model](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Box_Model/Introduction_to_the_CSS_box_model)
+    * [Media queries](https://css-tricks.com/css-media-queries/)
+    * [The 30 CSS Selectors You Must Memorize](https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048)
+    * [Article about multiple ways to select classes and id's](https://css-tricks.com/multiple-class-id-selectors)
+* Open-Source courses
+    * [FCC: Responsive Web Design Certificate](https://learn.freecodecamp.org/).  This site is great for mastering the basics of HTML & CSS + design.  The exercises are clear *and* helpful, plus there is a great online community so there are many helpful posts and videos for each exercise. (PS. the [Applied Accessiblity](https://learn.freecodecamp.org/responsive-web-design/applied-accessibility) exercises are assigned for homework by the end of this module!)
+    * [The Odin Project: HTML5 & CSS 3](https://www.theodinproject.com/courses/html5-and-css3). This is another great open source course that will help give some structure to your independent study. TOP is more project-oriented and pulls together resource from all over the internet to help set your study path.
+    * Both are great options, take a look at each and follow the one that helps you the most!
+* Video tutorials
+    * [Learn HTML5 and CSS3 From Scratch](https://www.youtube.com/watch?v=mU6anWqZJcc)(FCC)
+    * [Create a Website for Beginners](https://www.youtube.com/watch?v=kMT54MPz9oE)(FCC)
+    * [HTML Crash Course for Absolute Beginners](https://www.youtube.com/watch?v=UB1O30fR-EE)(Traversy)
+* HTML5 Semantic Tags 
+    * [dwuser](http://www.dwuser.com/education/content/an-introduction-to-the-html5-structural-elements/)
+    * [htmlgoodies](https://www.htmlgoodies.com/html5/markup/developing-in-html5-with-the-new-structure-elements-the-basics.html)
+    * [w3schools](https://www.w3schools.com/html/html5_semantic_elements.asp)
+* Common Mistakes
+    * [Mozilla Developer Network](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/HTML_and_CSS)
+    * [csulb](http://web.csulb.edu/divisions/students/dss/accessibility/web/webaim-12comm.html)
+    * [tips and tricks HQ](https://www.tipsandtricks-hq.com/10-common-html-mistakes-to-avoid-1980)
+    * [the server side](https://www.theserverside.com/tip/The-10-most-common-and-avoidable-HTML5-mistakes)
+    * [HTML5 doctor](http://html5doctor.com/avoiding-common-html5-mistakes/) (more advanced)
+    * [self-closing tags](http://xahlee.info/js/html5_non-closing_tag.html)
 
 
 
-### comparisons
-* [js.info](https://javascript.info/comparison)
-* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Comparison_Operators)
-* [=== & !== scripts](https://github.com/janke-learning/primitive-types/blob/master/strict-comparisons.md)
-* [equalities & coercion](https://janke-learning.org/equalities-coercion/)
-* [`==` & `===` tables](https://dorey.github.io/JavaScript-Equality-Table/)
-* [`==` game](https://eqeq.js.org/)
+__Games to learn CSS__
+* [the CSS diner](https://flukeout.github.io/#)
+* learn flexbox
+  * [flexbox froggy](https://flexboxfroggy.com/)
+  * [grid garden](https://cssgridgarden.com/)
+  * [flexbox defense](http://www.flexboxdefense.com/)
+  * [flexbox zombies](https://mastery.games/p/flexbox-zombies)
 
 
-### arrays and objects
-* arrays: [getting started](https://javascript.info/array)
-* arrays: [pop/push, shift/unshift](https://javascript.info/array#methods-pop-push-shift-unshift)
-* arrays: [native methods](https://javascript.info/array-methods)
-* objects: [getting started](https://javascript.info/object)
-* objects: [literals & properties](https://javascript.info/object#literals-and-properties)
-* objects: [dots vs. brackets](https://github.com/janke-learning/dots-vs-brackets)
-* [reference vs. values](https://github.com/janke-learning/reference-vs-value)
-* advanceder (from js.info)
-    * [Iterables](https://javascript.info/iterable)
-    * [Object.keys, values, entries](https://javascript.info/keys-values-entries)
-    * [Destructuring](https://javascript.info/destructuring-assignment)
-* deeper into arrays & objects
-    * [Native Array Methods](https://javascript.info/array-methods)
-    * [Iterables](https://javascript.info/iterable)
-    * [Object.keys, values, entries](https://javascript.info/keys-values-entries)
-    * [Destructuring](https://javascript.info/destructuring-assignment)
-    * [Rest & Spread](https://javascript.info/rest-parameters-spread-operator)
+__Learning Command Line__
 
-### scope
-* [variable scope](https://www.youtube.com/watch?v=9O-PCTfT6Rs&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u&index=3) (Guo)
-* [jl: block scope](https://github.com/janke-learning/block-scope-let-vs-var)
-* [sitepoint: lexical & block scope](https://www.sitepoint.com/demystifying-javascript-variable-scope-hoisting/)
-* [codeburst: lexical & block scope](https://codeburst.io/javascript-learn-understand-scope-f53d6592c726)
-* statements vs expressions: [one](https://en.hexlet.io/courses/intro_to_programming/lessons/expressions/theory_unit), [two](https://dev.to/promhize/javascript-in-depth-all-you-need-to-know-about-expressions-statements-and-expression-statements-5k2). Most simply: if it takes one step in python tutor, it's a statement.  If it has an operator, it's an expression.  A line of code can be both a statement and an expression
+_Why is command line important?_
 
 
-### conditionals
-* [hyf: conditionals](https://github.com/HackYourFuture/fundamentals/blob/master/fundamentals/conditional_execution.md)
-* javascript.info
-    * [type conversions](https://javascript.info/type-conversions)
-    * [comparisons](https://javascript.info/comparison)
-    * [conditionals](https://javascript.info/ifelse)
-    * [logical operators](https://javascript.info/logical-operators)
-* Truthy & Falsey:
-  * [A video](https://www.youtube.com/watch?v=J4N6ETFpdkA)
-  * [truthiness](https://github.com/janke-learning/truthiness)
-  * [Deep dive](https://www.sitepoint.com/javascript-truthy-falsy/)
-  * [All things truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)
-  * [All things falsey](https://developer.mozilla.org/en-US/docs/Glossary/Falsy)
-  * [Some Gotchas](https://codeburst.io/javascript-truthy-values-dont-always-equal-true-8afaf071a4a6)
+Next module you will begin using command line for:
+* Navigating between folders and files
+* Installing the testing library for the module exercises
+* Running the tests for your JS module exercises 
+* Basic git work (slowly transitioning from GitKraken to command line)
 
+_A little Exercise_  
+This challenge is a little introduction to creating, navigating and editing files directly from command line, without any clicking!
+* Try to replicate [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) (including the file contents!) using [smith-unna's online command line / tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i).
 
-### so many loops!
-* [So many of them!](https://www.hackreactor.com/blog/javascript-loops-difference-between-types-while-for-in)
-* [javascript.info](https://javascript.info/while-for)
-* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration)
-* [interactive examples](http://www.dofactory.com/tutorial/javascript-loops)
-* For's vs While's:
-    * [StackOverflow](https://stackoverflow.com/questions/39969145/while-loops-vs-for-loops-in-javascript)
-    * [TeamTreeHouse](https://teamtreehouse.com/community/why-use-while-loop-instead-of-for)
-* While vs Do While:
-    * [Digital Ocean](https://www.digitalocean.com/community/tutorials/using-while-and-do-while-loops-in-javascript)
-    * [Tutorial GateWay](https://www.tutorialgateway.org/difference-between-javascript-while-and-do-while-loop/)
-* [performance -> standard for loop](https://www.sixhat.net/comparing-javascript-loops-performance-for-do-while-for-in.html)
-
-
-
-
-
-
-### deeper look at execution
-* statements vs expressions
-    * [hexlet](https://en.hexlet.io/courses/intro_to_programming/lessons/expressions/theory_unit)
-    * [dev.to](https://dev.to/promhize/javascript-in-depth-all-you-need-to-know-about-expressions-statements-and-expression-statements-5k2).
-    * If it takes one step in python tutor, it's a statement.  If it has an operator, it's an expression.  A line of code can be both a statement and an expression
-* expressions vs. operators
-    * Over Views:[dev.to](https://dev.to/promhize/javascript-in-depth-all-you-need-to-know-about-expressions-statements-and-expression-statements-5k2), [flaviocopes](https://flaviocopes.com/javascript-expressions/), [lib.ru](http://lib.ru/%3E%3C/JAVA/javascr/expr.html)
-    * In Depth: [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators), [2ality](http://2ality.com/2012/09/expressions-vs-statements.html)
-    * Assignment vs Comparison: [Overview (study with PyTut)](https://www.quirksmode.org/blog/archives/2008/01/using_the_assig.html#link1), [This isn't just a JS thing](http://wiki.c2.com/?AssignmentVsEqualityOperator)
-
-
----
-
-### Here are some links to study code similar to your projects:
-* [three layer handlers](https://github.com/janke-learning/three-layer-handers) (code to study)
-* [array methods](https://github.com/HackYourFutureBelgium/array-methods) (code to study)
-* [equalities coercion](https://janke-learning.org/equalities-coercion/) (code to study)
-* [arithmetic coercion](https://janke-learning.org/arithmetic-coercion/) (code to study)
-
-
-
-
-
-
-
+_Resources_
+* [smith-unna command line tutorial](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
+*  nice video intros: [Jesse Showalter](https://www.youtube.com/watch?v=5XgBd6rjuDQ), [Joe Collins](https://www.youtube.com/watch?v=oxuRxtrO2Ag), [Briana](https://www.youtube.com/watch?v=BFMyUgF6I8Y)
+* [Terminus: a game](https://web.mit.edu/mprat/Public/web/Terminus/Web/main.html)
+* [relative vs. absolute paths](https://www.youtube.com/watch?v=ephId3mYu9o)
+* [a good reference](https://github.com/HackYourFuture/CommandLine)
 
